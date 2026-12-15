@@ -1,0 +1,20 @@
+# Algoritmos em Python
+
+Coleção de algoritmos clássicos em Python puro, sem dependências, cada um com
+explicação, complexidade e testes.
+
+## Algoritmos
+
+| Algoritmo | Arquivo | Categoria |
+|---|---|---|
+| Busca binária | [algoritmos/busca_binaria.py](algoritmos/busca_binaria.py) | Busca |
+
+Os próximos estão no [ROADMAP.md](ROADMAP.md).
+
+## Rodando os testes
+
+Requer Python 3.10 ou mais recente.
+
+```bash
+python -m unittest discover -s testes -t .
+```
