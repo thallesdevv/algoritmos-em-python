@@ -6,7 +6,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 ## Busca
 - [x] busca_binaria — Busca binária
 - [x] busca_linear — Busca linear
-- [ ] busca_ternaria — Busca ternária
+- [x] busca_ternaria — Busca ternária
 - [ ] busca_por_interpolacao — Busca por interpolação
 - [ ] busca_exponencial — Busca exponencial
 
