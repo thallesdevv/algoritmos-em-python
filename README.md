@@ -8,6 +8,7 @@ explicação, complexidade e testes.
 | Algoritmo | Arquivo | Categoria |
 |---|---|---|
 | Busca binária | [algoritmos/busca_binaria.py](algoritmos/busca_binaria.py) | Busca |
+| Busca linear | [algoritmos/busca_linear.py](algoritmos/busca_linear.py) | Busca |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
