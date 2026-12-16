@@ -10,6 +10,7 @@ explicação, complexidade e testes.
 | Busca binária | [algoritmos/busca_binaria.py](algoritmos/busca_binaria.py) | Busca |
 | Busca linear | [algoritmos/busca_linear.py](algoritmos/busca_linear.py) | Busca |
 | Busca ternária | [algoritmos/busca_ternaria.py](algoritmos/busca_ternaria.py) | Busca |
+| Busca por interpolação | [algoritmos/busca_por_interpolacao.py](algoritmos/busca_por_interpolacao.py) | Busca |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
