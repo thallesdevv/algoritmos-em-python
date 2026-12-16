@@ -8,7 +8,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] busca_linear — Busca linear
 - [x] busca_ternaria — Busca ternária
 - [x] busca_por_interpolacao — Busca por interpolação
-- [ ] busca_exponencial — Busca exponencial
+- [x] busca_exponencial — Busca exponencial
 
 ## Ordenação
 - [ ] bubble_sort — Bubble sort

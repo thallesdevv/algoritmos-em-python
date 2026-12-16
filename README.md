@@ -11,6 +11,7 @@ explicação, complexidade e testes.
 | Busca linear | [algoritmos/busca_linear.py](algoritmos/busca_linear.py) | Busca |
 | Busca ternária | [algoritmos/busca_ternaria.py](algoritmos/busca_ternaria.py) | Busca |
 | Busca por interpolação | [algoritmos/busca_por_interpolacao.py](algoritmos/busca_por_interpolacao.py) | Busca |
+| Busca exponencial | [algoritmos/busca_exponencial.py](algoritmos/busca_exponencial.py) | Busca |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
