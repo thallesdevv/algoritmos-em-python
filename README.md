@@ -13,6 +13,7 @@ explicação, complexidade e testes.
 | Busca por interpolação | [algoritmos/busca_por_interpolacao.py](algoritmos/busca_por_interpolacao.py) | Busca |
 | Busca exponencial | [algoritmos/busca_exponencial.py](algoritmos/busca_exponencial.py) | Busca |
 | Bubble sort | [algoritmos/bubble_sort.py](algoritmos/bubble_sort.py) | Ordenação |
+| Insertion sort | [algoritmos/insertion_sort.py](algoritmos/insertion_sort.py) | Ordenação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

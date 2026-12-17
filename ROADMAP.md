@@ -12,7 +12,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 
 ## Ordenação
 - [x] bubble_sort — Bubble sort
-- [ ] insertion_sort — Insertion sort
+- [x] insertion_sort — Insertion sort
 - [ ] selection_sort — Selection sort
 - [ ] merge_sort — Merge sort
 - [ ] quick_sort — Quick sort
