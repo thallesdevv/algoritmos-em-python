@@ -11,7 +11,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] busca_exponencial — Busca exponencial
 
 ## Ordenação
-- [ ] bubble_sort — Bubble sort
+- [x] bubble_sort — Bubble sort
 - [ ] insertion_sort — Insertion sort
 - [ ] selection_sort — Selection sort
 - [ ] merge_sort — Merge sort
