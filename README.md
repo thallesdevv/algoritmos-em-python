@@ -12,6 +12,7 @@ explicação, complexidade e testes.
 | Busca ternária | [algoritmos/busca_ternaria.py](algoritmos/busca_ternaria.py) | Busca |
 | Busca por interpolação | [algoritmos/busca_por_interpolacao.py](algoritmos/busca_por_interpolacao.py) | Busca |
 | Busca exponencial | [algoritmos/busca_exponencial.py](algoritmos/busca_exponencial.py) | Busca |
+| Bubble sort | [algoritmos/bubble_sort.py](algoritmos/bubble_sort.py) | Ordenação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
