@@ -15,6 +15,7 @@ explicação, complexidade e testes.
 | Bubble sort | [algoritmos/bubble_sort.py](algoritmos/bubble_sort.py) | Ordenação |
 | Insertion sort | [algoritmos/insertion_sort.py](algoritmos/insertion_sort.py) | Ordenação |
 | Selection sort | [algoritmos/selection_sort.py](algoritmos/selection_sort.py) | Ordenação |
+| Merge sort | [algoritmos/merge_sort.py](algoritmos/merge_sort.py) | Ordenação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
