@@ -18,6 +18,7 @@ explicação, complexidade e testes.
 | Merge sort | [algoritmos/merge_sort.py](algoritmos/merge_sort.py) | Ordenação |
 | Quick sort | [algoritmos/quick_sort.py](algoritmos/quick_sort.py) | Ordenação |
 | Heap sort | [algoritmos/heap_sort.py](algoritmos/heap_sort.py) | Ordenação |
+| Counting sort | [algoritmos/counting_sort.py](algoritmos/counting_sort.py) | Ordenação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

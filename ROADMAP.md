@@ -17,7 +17,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] merge_sort — Merge sort
 - [x] quick_sort — Quick sort
 - [x] heap_sort — Heap sort
-- [ ] counting_sort — Counting sort
+- [x] counting_sort — Counting sort
 - [ ] radix_sort — Radix sort
 - [ ] shell_sort — Shell sort
 - [ ] bucket_sort — Bucket sort
