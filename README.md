@@ -23,6 +23,7 @@ explicação, complexidade e testes.
 | Shell sort | [algoritmos/shell_sort.py](algoritmos/shell_sort.py) | Ordenação |
 | Bucket sort | [algoritmos/bucket_sort.py](algoritmos/bucket_sort.py) | Ordenação |
 | MDC pelo algoritmo de Euclides | [algoritmos/mdc_euclides.py](algoritmos/mdc_euclides.py) | Matemática |
+| MMC | [algoritmos/mmc.py](algoritmos/mmc.py) | Matemática |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
