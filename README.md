@@ -24,6 +24,7 @@ explicação, complexidade e testes.
 | Bucket sort | [algoritmos/bucket_sort.py](algoritmos/bucket_sort.py) | Ordenação |
 | MDC pelo algoritmo de Euclides | [algoritmos/mdc_euclides.py](algoritmos/mdc_euclides.py) | Matemática |
 | MMC | [algoritmos/mmc.py](algoritmos/mmc.py) | Matemática |
+| Crivo de Eratóstenes | [algoritmos/crivo_de_eratostenes.py](algoritmos/crivo_de_eratostenes.py) | Matemática |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
