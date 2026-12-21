@@ -19,7 +19,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] heap_sort — Heap sort
 - [x] counting_sort — Counting sort
 - [x] radix_sort — Radix sort
-- [ ] shell_sort — Shell sort
+- [x] shell_sort — Shell sort
 - [ ] bucket_sort — Bucket sort
 
 ## Matemática

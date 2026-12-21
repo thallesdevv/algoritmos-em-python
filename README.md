@@ -20,6 +20,7 @@ explicação, complexidade e testes.
 | Heap sort | [algoritmos/heap_sort.py](algoritmos/heap_sort.py) | Ordenação |
 | Counting sort | [algoritmos/counting_sort.py](algoritmos/counting_sort.py) | Ordenação |
 | Radix sort | [algoritmos/radix_sort.py](algoritmos/radix_sort.py) | Ordenação |
+| Shell sort | [algoritmos/shell_sort.py](algoritmos/shell_sort.py) | Ordenação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
