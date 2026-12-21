@@ -26,7 +26,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] mdc_euclides — MDC pelo algoritmo de Euclides
 - [x] mmc — MMC
 - [x] crivo_de_eratostenes — Crivo de Eratóstenes
-- [ ] eh_primo — Teste de primalidade
+- [x] eh_primo — Teste de primalidade
 - [ ] fatorial — Fatorial (iterativo e recursivo)
 - [ ] fibonacci — Fibonacci com memoização
 - [ ] potencia_rapida — Exponenciação rápida
