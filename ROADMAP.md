@@ -20,7 +20,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] counting_sort — Counting sort
 - [x] radix_sort — Radix sort
 - [x] shell_sort — Shell sort
-- [ ] bucket_sort — Bucket sort
+- [x] bucket_sort — Bucket sort
 
 ## Matemática
 - [ ] mdc_euclides — MDC pelo algoritmo de Euclides
