@@ -22,6 +22,7 @@ explicação, complexidade e testes.
 | Radix sort | [algoritmos/radix_sort.py](algoritmos/radix_sort.py) | Ordenação |
 | Shell sort | [algoritmos/shell_sort.py](algoritmos/shell_sort.py) | Ordenação |
 | Bucket sort | [algoritmos/bucket_sort.py](algoritmos/bucket_sort.py) | Ordenação |
+| MDC pelo algoritmo de Euclides | [algoritmos/mdc_euclides.py](algoritmos/mdc_euclides.py) | Matemática |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

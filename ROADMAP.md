@@ -23,7 +23,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] bucket_sort — Bucket sort
 
 ## Matemática
-- [ ] mdc_euclides — MDC pelo algoritmo de Euclides
+- [x] mdc_euclides — MDC pelo algoritmo de Euclides
 - [ ] mmc — MMC
 - [ ] crivo_de_eratostenes — Crivo de Eratóstenes
 - [ ] eh_primo — Teste de primalidade
