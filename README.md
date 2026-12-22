@@ -37,6 +37,7 @@ explicação, complexidade e testes.
 | Verificação de anagrama | [algoritmos/anagrama.py](algoritmos/anagrama.py) | Strings |
 | Cifra de César | [algoritmos/cifra_de_cesar.py](algoritmos/cifra_de_cesar.py) | Strings |
 | Busca de padrão KMP | [algoritmos/kmp.py](algoritmos/kmp.py) | Strings |
+| Busca de padrão Rabin-Karp | [algoritmos/rabin_karp.py](algoritmos/rabin_karp.py) | Strings |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
