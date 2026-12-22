@@ -42,7 +42,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] kmp — Busca de padrão KMP
 - [x] rabin_karp — Busca de padrão Rabin-Karp
 - [x] distancia_levenshtein — Distância de Levenshtein
-- [ ] maior_prefixo_comum — Maior prefixo comum
+- [x] maior_prefixo_comum — Maior prefixo comum
 - [ ] compressao_rle — Compressão RLE
 - [ ] numeros_romanos — Conversão de/para números romanos
 - [ ] validacao_parenteses — Validação de parênteses balanceados
