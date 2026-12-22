@@ -27,6 +27,7 @@ explicação, complexidade e testes.
 | Crivo de Eratóstenes | [algoritmos/crivo_de_eratostenes.py](algoritmos/crivo_de_eratostenes.py) | Matemática |
 | Teste de primalidade | [algoritmos/eh_primo.py](algoritmos/eh_primo.py) | Matemática |
 | Fatorial (iterativo e recursivo) | [algoritmos/fatorial.py](algoritmos/fatorial.py) | Matemática |
+| Fibonacci com memoização | [algoritmos/fibonacci.py](algoritmos/fibonacci.py) | Matemática |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
