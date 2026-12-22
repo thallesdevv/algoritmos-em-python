@@ -29,7 +29,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] eh_primo — Teste de primalidade
 - [x] fatorial — Fatorial (iterativo e recursivo)
 - [x] fibonacci — Fibonacci com memoização
-- [ ] potencia_rapida — Exponenciação rápida
+- [x] potencia_rapida — Exponenciação rápida
 - [ ] numeros_perfeitos — Números perfeitos
 - [ ] conversao_de_base — Conversão entre bases numéricas
 - [ ] raiz_quadrada_newton — Raiz quadrada pelo método de Newton
