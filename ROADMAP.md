@@ -36,7 +36,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] coeficiente_binomial — Coeficiente binomial
 
 ## Strings
-- [ ] palindromo — Verificação de palíndromo
+- [x] palindromo — Verificação de palíndromo
 - [ ] anagrama — Verificação de anagrama
 - [ ] cifra_de_cesar — Cifra de César
 - [ ] kmp — Busca de padrão KMP
