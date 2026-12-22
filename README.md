@@ -36,6 +36,7 @@ explicação, complexidade e testes.
 | Verificação de palíndromo | [algoritmos/palindromo.py](algoritmos/palindromo.py) | Strings |
 | Verificação de anagrama | [algoritmos/anagrama.py](algoritmos/anagrama.py) | Strings |
 | Cifra de César | [algoritmos/cifra_de_cesar.py](algoritmos/cifra_de_cesar.py) | Strings |
+| Busca de padrão KMP | [algoritmos/kmp.py](algoritmos/kmp.py) | Strings |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
