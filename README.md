@@ -30,6 +30,7 @@ explicação, complexidade e testes.
 | Fibonacci com memoização | [algoritmos/fibonacci.py](algoritmos/fibonacci.py) | Matemática |
 | Exponenciação rápida | [algoritmos/potencia_rapida.py](algoritmos/potencia_rapida.py) | Matemática |
 | Números perfeitos | [algoritmos/numeros_perfeitos.py](algoritmos/numeros_perfeitos.py) | Matemática |
+| Conversão entre bases numéricas | [algoritmos/conversao_de_base.py](algoritmos/conversao_de_base.py) | Matemática |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
