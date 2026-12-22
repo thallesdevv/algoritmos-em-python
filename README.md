@@ -31,6 +31,7 @@ explicação, complexidade e testes.
 | Exponenciação rápida | [algoritmos/potencia_rapida.py](algoritmos/potencia_rapida.py) | Matemática |
 | Números perfeitos | [algoritmos/numeros_perfeitos.py](algoritmos/numeros_perfeitos.py) | Matemática |
 | Conversão entre bases numéricas | [algoritmos/conversao_de_base.py](algoritmos/conversao_de_base.py) | Matemática |
+| Raiz quadrada pelo método de Newton | [algoritmos/raiz_quadrada_newton.py](algoritmos/raiz_quadrada_newton.py) | Matemática |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
