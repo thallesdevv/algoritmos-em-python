@@ -28,6 +28,7 @@ explicação, complexidade e testes.
 | Teste de primalidade | [algoritmos/eh_primo.py](algoritmos/eh_primo.py) | Matemática |
 | Fatorial (iterativo e recursivo) | [algoritmos/fatorial.py](algoritmos/fatorial.py) | Matemática |
 | Fibonacci com memoização | [algoritmos/fibonacci.py](algoritmos/fibonacci.py) | Matemática |
+| Exponenciação rápida | [algoritmos/potencia_rapida.py](algoritmos/potencia_rapida.py) | Matemática |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
