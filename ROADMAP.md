@@ -30,7 +30,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] fatorial — Fatorial (iterativo e recursivo)
 - [x] fibonacci — Fibonacci com memoização
 - [x] potencia_rapida — Exponenciação rápida
-- [ ] numeros_perfeitos — Números perfeitos
+- [x] numeros_perfeitos — Números perfeitos
 - [ ] conversao_de_base — Conversão entre bases numéricas
 - [ ] raiz_quadrada_newton — Raiz quadrada pelo método de Newton
 - [ ] coeficiente_binomial — Coeficiente binomial
