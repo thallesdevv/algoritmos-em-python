@@ -37,7 +37,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 
 ## Strings
 - [x] palindromo — Verificação de palíndromo
-- [ ] anagrama — Verificação de anagrama
+- [x] anagrama — Verificação de anagrama
 - [ ] cifra_de_cesar — Cifra de César
 - [ ] kmp — Busca de padrão KMP
 - [ ] rabin_karp — Busca de padrão Rabin-Karp

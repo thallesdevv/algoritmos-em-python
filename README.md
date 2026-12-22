@@ -34,6 +34,7 @@ explicação, complexidade e testes.
 | Raiz quadrada pelo método de Newton | [algoritmos/raiz_quadrada_newton.py](algoritmos/raiz_quadrada_newton.py) | Matemática |
 | Coeficiente binomial | [algoritmos/coeficiente_binomial.py](algoritmos/coeficiente_binomial.py) | Matemática |
 | Verificação de palíndromo | [algoritmos/palindromo.py](algoritmos/palindromo.py) | Strings |
+| Verificação de anagrama | [algoritmos/anagrama.py](algoritmos/anagrama.py) | Strings |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
