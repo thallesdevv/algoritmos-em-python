@@ -44,7 +44,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] distancia_levenshtein — Distância de Levenshtein
 - [x] maior_prefixo_comum — Maior prefixo comum
 - [x] compressao_rle — Compressão RLE
-- [ ] numeros_romanos — Conversão de/para números romanos
+- [x] numeros_romanos — Conversão de/para números romanos
 - [ ] validacao_parenteses — Validação de parênteses balanceados
 
 ## Estruturas de dados

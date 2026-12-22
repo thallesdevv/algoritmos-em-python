@@ -41,6 +41,7 @@ explicação, complexidade e testes.
 | Distância de Levenshtein | [algoritmos/distancia_levenshtein.py](algoritmos/distancia_levenshtein.py) | Strings |
 | Maior prefixo comum | [algoritmos/maior_prefixo_comum.py](algoritmos/maior_prefixo_comum.py) | Strings |
 | Compressão RLE | [algoritmos/compressao_rle.py](algoritmos/compressao_rle.py) | Strings |
+| Conversão de/para números romanos | [algoritmos/numeros_romanos.py](algoritmos/numeros_romanos.py) | Strings |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
