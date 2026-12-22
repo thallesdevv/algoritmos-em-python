@@ -41,7 +41,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] cifra_de_cesar — Cifra de César
 - [x] kmp — Busca de padrão KMP
 - [x] rabin_karp — Busca de padrão Rabin-Karp
-- [ ] distancia_levenshtein — Distância de Levenshtein
+- [x] distancia_levenshtein — Distância de Levenshtein
 - [ ] maior_prefixo_comum — Maior prefixo comum
 - [ ] compressao_rle — Compressão RLE
 - [ ] numeros_romanos — Conversão de/para números romanos
