@@ -33,7 +33,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] numeros_perfeitos — Números perfeitos
 - [x] conversao_de_base — Conversão entre bases numéricas
 - [x] raiz_quadrada_newton — Raiz quadrada pelo método de Newton
-- [ ] coeficiente_binomial — Coeficiente binomial
+- [x] coeficiente_binomial — Coeficiente binomial
 
 ## Strings
 - [ ] palindromo — Verificação de palíndromo

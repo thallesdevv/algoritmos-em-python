@@ -32,6 +32,7 @@ explicação, complexidade e testes.
 | Números perfeitos | [algoritmos/numeros_perfeitos.py](algoritmos/numeros_perfeitos.py) | Matemática |
 | Conversão entre bases numéricas | [algoritmos/conversao_de_base.py](algoritmos/conversao_de_base.py) | Matemática |
 | Raiz quadrada pelo método de Newton | [algoritmos/raiz_quadrada_newton.py](algoritmos/raiz_quadrada_newton.py) | Matemática |
+| Coeficiente binomial | [algoritmos/coeficiente_binomial.py](algoritmos/coeficiente_binomial.py) | Matemática |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
