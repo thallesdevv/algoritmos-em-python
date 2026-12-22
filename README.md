@@ -40,6 +40,7 @@ explicação, complexidade e testes.
 | Busca de padrão Rabin-Karp | [algoritmos/rabin_karp.py](algoritmos/rabin_karp.py) | Strings |
 | Distância de Levenshtein | [algoritmos/distancia_levenshtein.py](algoritmos/distancia_levenshtein.py) | Strings |
 | Maior prefixo comum | [algoritmos/maior_prefixo_comum.py](algoritmos/maior_prefixo_comum.py) | Strings |
+| Compressão RLE | [algoritmos/compressao_rle.py](algoritmos/compressao_rle.py) | Strings |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
