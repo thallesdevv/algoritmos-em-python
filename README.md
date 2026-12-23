@@ -52,6 +52,7 @@ explicação, complexidade e testes.
 | Trie | [algoritmos/trie.py](algoritmos/trie.py) | Estruturas de dados |
 | Cache LRU | [algoritmos/lru_cache.py](algoritmos/lru_cache.py) | Estruturas de dados |
 | Busca em largura | [algoritmos/bfs.py](algoritmos/bfs.py) | Grafos |
+| Busca em profundidade | [algoritmos/dfs.py](algoritmos/dfs.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
