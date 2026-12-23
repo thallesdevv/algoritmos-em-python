@@ -50,6 +50,7 @@ explicação, complexidade e testes.
 | Heap mínimo | [algoritmos/heap_minimo.py](algoritmos/heap_minimo.py) | Estruturas de dados |
 | Union-Find | [algoritmos/union_find.py](algoritmos/union_find.py) | Estruturas de dados |
 | Trie | [algoritmos/trie.py](algoritmos/trie.py) | Estruturas de dados |
+| Cache LRU | [algoritmos/lru_cache.py](algoritmos/lru_cache.py) | Estruturas de dados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
