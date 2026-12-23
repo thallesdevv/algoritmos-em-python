@@ -45,7 +45,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] maior_prefixo_comum — Maior prefixo comum
 - [x] compressao_rle — Compressão RLE
 - [x] numeros_romanos — Conversão de/para números romanos
-- [ ] validacao_parenteses — Validação de parênteses balanceados
+- [x] validacao_parenteses — Validação de parênteses balanceados
 
 ## Estruturas de dados
 - [ ] pilha — Pilha
