@@ -57,6 +57,7 @@ explicação, complexidade e testes.
 | Ordenação topológica | [algoritmos/ordenacao_topologica.py](algoritmos/ordenacao_topologica.py) | Grafos |
 | Kruskal | [algoritmos/kruskal.py](algoritmos/kruskal.py) | Grafos |
 | Prim | [algoritmos/prim.py](algoritmos/prim.py) | Grafos |
+| Bellman-Ford | [algoritmos/bellman_ford.py](algoritmos/bellman_ford.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
