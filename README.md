@@ -48,6 +48,7 @@ explicação, complexidade e testes.
 | Lista ligada | [algoritmos/lista_ligada.py](algoritmos/lista_ligada.py) | Estruturas de dados |
 | Árvore binária de busca | [algoritmos/arvore_binaria_busca.py](algoritmos/arvore_binaria_busca.py) | Estruturas de dados |
 | Heap mínimo | [algoritmos/heap_minimo.py](algoritmos/heap_minimo.py) | Estruturas de dados |
+| Union-Find | [algoritmos/union_find.py](algoritmos/union_find.py) | Estruturas de dados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
