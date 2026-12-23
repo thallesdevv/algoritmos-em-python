@@ -51,6 +51,7 @@ explicação, complexidade e testes.
 | Union-Find | [algoritmos/union_find.py](algoritmos/union_find.py) | Estruturas de dados |
 | Trie | [algoritmos/trie.py](algoritmos/trie.py) | Estruturas de dados |
 | Cache LRU | [algoritmos/lru_cache.py](algoritmos/lru_cache.py) | Estruturas de dados |
+| Busca em largura | [algoritmos/bfs.py](algoritmos/bfs.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
