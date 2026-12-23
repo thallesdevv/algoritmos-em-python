@@ -55,7 +55,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] heap_minimo — Heap mínimo
 - [x] union_find — Union-Find
 - [x] trie — Trie
-- [ ] lru_cache — Cache LRU
+- [x] lru_cache — Cache LRU
 
 ## Grafos
 - [ ] bfs — Busca em largura
