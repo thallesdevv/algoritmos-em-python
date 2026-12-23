@@ -56,6 +56,7 @@ explicação, complexidade e testes.
 | Dijkstra | [algoritmos/dijkstra.py](algoritmos/dijkstra.py) | Grafos |
 | Ordenação topológica | [algoritmos/ordenacao_topologica.py](algoritmos/ordenacao_topologica.py) | Grafos |
 | Kruskal | [algoritmos/kruskal.py](algoritmos/kruskal.py) | Grafos |
+| Prim | [algoritmos/prim.py](algoritmos/prim.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
