@@ -48,7 +48,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] validacao_parenteses — Validação de parênteses balanceados
 
 ## Estruturas de dados
-- [ ] pilha — Pilha
+- [x] pilha — Pilha
 - [ ] fila — Fila
 - [ ] lista_ligada — Lista ligada
 - [ ] arvore_binaria_busca — Árvore binária de busca
