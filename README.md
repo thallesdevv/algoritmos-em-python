@@ -3,6 +3,21 @@
 Coleção de algoritmos clássicos em Python puro, sem dependências, cada um com
 explicação, complexidade e testes.
 
+## Visualizador
+
+Abra [visualizador/index.html](visualizador/index.html) no navegador para ver
+sete ordenações, cinco buscas e a árvore binária de busca em ação, lado a lado
+ou linha por linha.
+
+As animações não são uma reimplementação: o
+[gerar_dados.py](visualizador/gerar_dados.py) executa os algoritmos deste
+repositório e grava cada linha com `sys.settrace`. Depois de mudar um deles,
+gere os dados de novo:
+
+```bash
+python -m visualizador.gerar_dados
+```
+
 ## Algoritmos
 
 | Algoritmo | Arquivo | Categoria |
