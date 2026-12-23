@@ -42,6 +42,7 @@ explicação, complexidade e testes.
 | Maior prefixo comum | [algoritmos/maior_prefixo_comum.py](algoritmos/maior_prefixo_comum.py) | Strings |
 | Compressão RLE | [algoritmos/compressao_rle.py](algoritmos/compressao_rle.py) | Strings |
 | Conversão de/para números romanos | [algoritmos/numeros_romanos.py](algoritmos/numeros_romanos.py) | Strings |
+| Validação de parênteses balanceados | [algoritmos/validacao_parenteses.py](algoritmos/validacao_parenteses.py) | Strings |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
