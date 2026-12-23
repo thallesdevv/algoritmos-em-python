@@ -14,7 +14,7 @@ class TestVisualizador(unittest.TestCase):
             for caso, gravacao in algoritmo["casos"].items():
                 with self.subTest(algoritmo=algoritmo["id"], caso=caso):
                     itens = list(gravacao["entrada"])
-                    for _, _, mudancas, _, _ in gravacao["passos"]:
+                    for _, _, mudancas, *_ in gravacao["passos"]:
                         for posicao, valor in mudancas:
                             itens[posicao] = valor
                     self.assertEqual(itens, sorted(gravacao["entrada"]))
@@ -24,7 +24,7 @@ class TestVisualizador(unittest.TestCase):
         merge = next(a for a in self.dados["ordenacao"]["algoritmos"] if a["id"] == "merge_sort")
         for gravacao in merge["casos"].values():
             itens = list(gravacao["entrada"])
-            for _, _, mudancas, _, _ in gravacao["passos"]:
+            for _, _, mudancas, *_ in gravacao["passos"]:
                 for posicao, valor in mudancas:
                     itens[posicao] = valor
                 self.assertEqual(sorted(itens), sorted(gravacao["entrada"]))
@@ -47,6 +47,23 @@ class TestVisualizador(unittest.TestCase):
             gravacao = ordem["casos"][""]
             nos = [m[0] for passo in gravacao["passos"] for m in passo[2]]
             self.assertEqual(sorted(nos), sorted(gravacao["entrada"]))
+
+    def test_toda_comparacao_aparece_destacada(self):
+        for algoritmo in self.dados["ordenacao"]["algoritmos"]:
+            for caso, gravacao in algoritmo["casos"].items():
+                with self.subTest(algoritmo=algoritmo["id"], caso=caso):
+                    passos = gravacao["passos"]
+                    for passo, seguinte in zip(passos, passos[1:]):
+                        comparou = seguinte[3] > passo[3]
+                        self.assertEqual(bool(passo[5]), comparou)
+
+    def test_bubble_sort_compara_vizinhos(self):
+        bubble = self.dados["ordenacao"]["algoritmos"][0]
+        for gravacao in bubble["casos"].values():
+            for passo in gravacao["passos"]:
+                if passo[5]:
+                    i = passo[1][1]
+                    self.assertEqual(passo[5], [i, i + 1])
 
     def test_licoes_dizem_a_verdade(self):
         def totais(grupo, caso):

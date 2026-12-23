@@ -69,15 +69,17 @@ BUSCA = {
 
 
 class Numero(int):
-    """Inteiro que conta quantas vezes foi comparado."""
+    """Inteiro que conta comparações e anota quem foi comparado."""
 
     comparacoes = 0
+    comparados: list[object] = []
 
     def _contar(nome: str) -> Callable[[int, object], bool]:  # noqa: N805
         original = getattr(int, nome)
 
         def comparar(self: int, outro: object) -> bool:
             Numero.comparacoes += 1
+            Numero.comparados += (self, outro)
             return original(self, outro)
 
         return comparar
@@ -192,26 +194,47 @@ class Narrador:
                 f"{quadro.f_code.co_filename} em explicacoes.py"
             )
         # Montar a frase não pode contar como trabalho do algoritmo.
-        comparacoes = Numero.comparacoes
+        comparacoes, comparados = Numero.comparacoes, len(Numero.comparados)
         texto = eval(self._frases[quadro.f_lineno], dict(quadro.f_locals))
         Numero.comparacoes = comparacoes
+        del Numero.comparados[comparados:]
         if texto not in self._indices:
             self._indices[texto] = len(self.textos)
             self.textos.append(texto)
         return self._indices[texto]
 
 
+def _anotar_comparados(passos: list[list[Any]], exibida: list[int]) -> None:
+    """Guarda no último passo as posições que a linha dele comparou."""
+    if passos and Numero.comparados:
+        # Compara por identidade, porque a lista pode ter números repetidos.
+        lugares = {id(item): i for i, item in reversed(list(enumerate(exibida)))}
+        passos[-1][5] = sorted(
+            {lugares[id(n)] for n in Numero.comparados if id(n) in lugares}
+        )
+    Numero.comparados.clear()
+
+
+def _trecho(inicio: int | None, fim: int | None) -> list[int] | None:
+    """Pontas do trecho em uso, ou ``None`` se não houver um."""
+    if inicio is None or fim is None or inicio > fim:
+        return None
+    return [inicio, fim]
+
+
 def gravar_ordenacao(nome: str, itens: list[int]) -> dict[str, Any]:
     """Executa a ordenação ``nome`` e devolve os passos gravados.
 
-    Cada passo é ``[linha, valores, mudancas, comparacoes, texto]``, em que
-    ``mudancas`` lista os pares ``[posicao, novo_valor]`` e ``texto`` é a
-    posição da explicação em ``textos``.
+    Cada passo é ``[linha, valores, mudancas, comparacoes, texto, comparados,
+    trecho]``: ``mudancas`` lista os pares ``[posicao, novo_valor]``, ``texto``
+    é a posição da explicação em ``textos``, ``comparados`` são as posições que
+    a linha compara e ``trecho``, as pontas da parte da lista em uso.
     """
     modulo = importlib.import_module(f"algoritmos.{nome}")
     funcoes = ORDENACAO[nome][1]
     narrador = Narrador(modulo, funcoes)
-    exibida = list(itens)
+    entrada = [Numero(v) for v in itens]
+    exibida: list[int] = list(entrada)
     passos: list[list[Any]] = []
     lista: list[int] | None = None
     deslocamentos: dict[FrameType, int] = {}
@@ -229,18 +252,23 @@ def gravar_ordenacao(nome: str, itens: list[int]) -> dict[str, Any]:
 
     def ao_executar(quadro: FrameType) -> None:
         nonlocal lista
+        _anotar_comparados(passos, exibida)
         locais = quadro.f_locals
         funcao = quadro.f_code.co_name
         valores = _valores(quadro, funcoes[funcao])
         atual = list(exibida)
+        trecho = _trecho(locais.get("inicio"), locais.get("fim"))
         if nome == "merge_sort":
             inicio = deslocamentos.get(quadro, 0)
+            if funcao == "_ordenar":
+                trecho = _trecho(inicio, inicio + len(locais["itens"]) - 1)
             if funcao == "_ordenar" and valores[0] is not None:
                 valores[0] = [valores[0], inicio + valores[0]]
             if funcao == "intercalar" and "j" in locais:
                 esquerda, direita = locais["esquerda"], locais["direita"]
                 pronto, i, j = locais["resultado"], locais["i"], locais["j"]
                 total_i, total_j = len(esquerda), len(direita)
+                trecho = _trecho(inicio, inicio + total_i + total_j - 1)
                 if i < total_i and j < total_j and len(pronto) > i + j:
                     # O item já foi copiado, mas o índice ainda não andou.
                     if locais["pega_direita"]:
@@ -269,14 +297,12 @@ def gravar_ordenacao(nome: str, itens: list[int]) -> dict[str, Any]:
             for i, (velho, novo) in enumerate(zip(exibida, atual))
             if int(velho) != int(novo)
         ]
-        exibida[:] = [int(v) for v in atual]
-        total = Numero.comparacoes
-        passos.append(
-            [quadro.f_lineno, valores, mudancas, total, narrador.narrar(quadro)]
-        )
+        exibida[:] = atual
+        total, texto = Numero.comparacoes, narrador.narrar(quadro)
+        passos.append([quadro.f_lineno, valores, mudancas, total, texto, [], trecho])
 
     Numero.comparacoes = 0
-    entrada = [Numero(v) for v in itens]
+    Numero.comparados.clear()
     funcao = getattr(modulo, nome)
     saida = _observar(
         modulo, funcoes, ao_executar, lambda: funcao(entrada), ao_chamar
@@ -305,7 +331,9 @@ def gravar_busca(nome: str, itens: list[int], alvo: int) -> dict[str, Any]:
         texto = narrador.narrar(quadro)
         del lista.leituras[vistas:]
         valores = _valores(quadro, funcoes[nome])
-        passos.append([quadro.f_lineno, valores, lidas, vistas, texto])
+        locais = quadro.f_locals
+        trecho = _trecho(locais.get("inicio"), locais.get("fim"))
+        passos.append([quadro.f_lineno, valores, lidas, vistas, texto, [], trecho])
 
     funcao = getattr(modulo, nome)
     saida = _observar(modulo, funcoes, ao_executar, lambda: funcao(lista, alvo))
