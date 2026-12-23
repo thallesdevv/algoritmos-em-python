@@ -7,7 +7,7 @@ const GRUPOS = {
   ordenacao: {
     titulo: "Sete ordenações, a mesma lista",
     resumo: "Todas avançam uma comparação por vez. Clique em uma para ver o código passo a passo.",
-    legenda: "Cada barra é um número: quanto maior, mais alta e mais amarela. O contorno mostra o que acabou de mudar de lugar.",
+    legenda: "Quanto maior o número, mais alta e amarela a barra. O contorno marca os números comparados ou trocados. As claras estão fora do trecho em uso.",
     unidade: COMPARACOES, caso: "Lista", colunas: 4, velocidade: 62,
   },
   busca: {
@@ -43,7 +43,7 @@ function cor(t) {
 function criarCena(palco, tipo, gravacao) {
   const { entrada, passos } = gravacao;
   const maximo = Math.max(...entrada);
-  let atual, itens, destaques, lidas, nos;
+  let atual, itens, destaques, trecho, lidas, nos;
 
   palco.replaceChildren();
   const barras = tipo === "arvore" ? [] : entrada.map(() => {
@@ -54,13 +54,15 @@ function criarCena(palco, tipo, gravacao) {
   });
 
   function zerar() {
-    atual = -1; itens = [...entrada]; destaques = []; lidas = new Set(); nos = new Map();
+    atual = -1; itens = [...entrada]; destaques = []; trecho = null; lidas = new Set(); nos = new Map();
   }
 
-  function aplicar([, , mudancas]) {
+  function aplicar([, , mudancas, , , comparados, parte]) {
+    trecho = parte;
     if (tipo === "ordenacao") {
       if (mudancas.length) destaques = mudancas.map(([i]) => i);
       for (const [i, valor] of mudancas) itens[i] = valor;
+      if (comparados.length) destaques = comparados;
     } else if (tipo === "busca") {
       if (mudancas.length) destaques = mudancas;
       mudancas.forEach(i => lidas.add(i));
@@ -73,20 +75,24 @@ function criarCena(palco, tipo, gravacao) {
 
   function desenharBarras() {
     const acabou = atual === passos.length - 1;
-    if (acabou) destaques = tipo === "busca" ? [gravacao.resultado] : [];
+    if (acabou) {
+      trecho = null;
+      destaques = tipo === "busca" ? [gravacao.resultado] : [];
+    }
     barras.forEach((barra, i) => {
       barra.style.height = `${8 + 92 * itens[i] / maximo}%`;
       barra.style.background = cor((itens[i] - 1) / (maximo - 1));
       barra.classList.toggle("apagada", tipo === "busca" && !lidas.has(i));
       barra.classList.toggle("destaque", destaques.includes(i));
+      barra.classList.toggle("fora", trecho !== null && (i < trecho[0] || i > trecho[1]));
     });
   }
 
   function desenharArvore() {
-    const largura = 480, altura = 300, raio = 15;
+    const largura = 480, altura = 300, raio = 18;
     const niveis = Math.max(6, gravacao.resultado);
-    const x = v => 20 + (v - 1) * (largura - 40) / (maximo - 1);
-    const y = v => 18 + nos.get(v).nivel * (altura - 36) / (niveis - 1);
+    const x = v => 21 + (v - 1) * (largura - 42) / (maximo - 1);
+    const y = v => 21 + nos.get(v).nivel * (altura - 42) / (niveis - 1);
     const visitado = passos[atual][1][2];
     let linhas = "", circulos = "";
     for (const [v, { pai }] of nos) {

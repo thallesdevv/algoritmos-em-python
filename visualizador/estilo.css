@@ -63,9 +63,10 @@ select { padding: 6px 8px; border: 1.5px solid var(--lilas-forte); border-radius
 .palco { position: relative; display: flex; align-items: flex-end; gap: 2px; }
 .barra { flex: 1; min-width: 0; border-radius: 2px 2px 0 0; }
 .barra.apagada { background: var(--lilas-forte) !important; }
+.barra.fora { opacity: .3; }
 .barra.destaque { box-shadow: 0 0 0 2px var(--tinta); }
 .palco svg { width: 100%; height: 100%; }
-.palco text { font: 600 13px var(--texto); text-anchor: middle; dominant-baseline: central; }
+.palco text { font: 600 18px var(--texto); text-anchor: middle; dominant-baseline: central; }
 
 /* Um algoritmo */
 #um { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1fr); gap: 24px; align-items: start; }
