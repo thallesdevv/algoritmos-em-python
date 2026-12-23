@@ -59,7 +59,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 
 ## Grafos
 - [x] bfs — Busca em largura
-- [ ] dfs — Busca em profundidade
+- [x] dfs — Busca em profundidade
 - [ ] dijkstra — Dijkstra
 - [ ] ordenacao_topologica — Ordenação topológica
 - [ ] kruskal — Kruskal
