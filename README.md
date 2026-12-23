@@ -45,6 +45,7 @@ explicação, complexidade e testes.
 | Validação de parênteses balanceados | [algoritmos/validacao_parenteses.py](algoritmos/validacao_parenteses.py) | Strings |
 | Pilha | [algoritmos/pilha.py](algoritmos/pilha.py) | Estruturas de dados |
 | Fila | [algoritmos/fila.py](algoritmos/fila.py) | Estruturas de dados |
+| Lista ligada | [algoritmos/lista_ligada.py](algoritmos/lista_ligada.py) | Estruturas de dados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
