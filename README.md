@@ -54,6 +54,7 @@ explicação, complexidade e testes.
 | Busca em largura | [algoritmos/bfs.py](algoritmos/bfs.py) | Grafos |
 | Busca em profundidade | [algoritmos/dfs.py](algoritmos/dfs.py) | Grafos |
 | Dijkstra | [algoritmos/dijkstra.py](algoritmos/dijkstra.py) | Grafos |
+| Ordenação topológica | [algoritmos/ordenacao_topologica.py](algoritmos/ordenacao_topologica.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
