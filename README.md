@@ -55,6 +55,7 @@ explicação, complexidade e testes.
 | Busca em profundidade | [algoritmos/dfs.py](algoritmos/dfs.py) | Grafos |
 | Dijkstra | [algoritmos/dijkstra.py](algoritmos/dijkstra.py) | Grafos |
 | Ordenação topológica | [algoritmos/ordenacao_topologica.py](algoritmos/ordenacao_topologica.py) | Grafos |
+| Kruskal | [algoritmos/kruskal.py](algoritmos/kruskal.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
