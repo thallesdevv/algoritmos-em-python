@@ -50,7 +50,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 ## Estruturas de dados
 - [x] pilha — Pilha
 - [x] fila — Fila
-- [ ] lista_ligada — Lista ligada
+- [x] lista_ligada — Lista ligada
 - [ ] arvore_binaria_busca — Árvore binária de busca
 - [ ] heap_minimo — Heap mínimo
 - [ ] union_find — Union-Find
