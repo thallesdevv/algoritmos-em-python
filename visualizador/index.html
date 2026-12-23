@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algoritmos em Python, linha por linha</title>
+<meta name="description" content="Veja sete ordenações, cinco buscas e uma árvore binária executando de verdade, com o código Python ao lado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root {
+  --papel: #ffffff;
+  --lilas: #f0eefa;
+  --lilas-forte: #d9d4ef;
+  --tinta: #21164f;
+  --tinta-suave: #5d5488;
+  --marca: #b8246f;
+  --sol: #ffc93d;
+  --texto: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --codigo: "JetBrains Mono", Consolas, monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1rem/1.5 var(--texto); }
+.pagina { max-width: 1240px; margin: 0 auto; padding: 24px 28px 40px; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--marca); outline-offset: 2px; }
+a { color: inherit; text-underline-offset: 3px; }
+
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a { text-decoration: none; color: var(--tinta-suave); padding: 4px 0; border-bottom: 3px solid transparent; }
+nav a[aria-current] { color: var(--tinta); font-weight: 600; border-color: var(--sol); }
+nav .fonte { margin-left: auto; text-decoration: underline; }
+h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); font-weight: 800; line-height: 1.02; letter-spacing: -.03em; margin: 20px 0 8px; text-wrap: balance; }
+.resumo { margin: 0; max-width: 68ch; color: var(--tinta-suave); }
+
+.controles { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 20px 0 16px; }
+.controles label { display: flex; align-items: center; gap: 8px; }
+.principal { background: var(--tinta); color: #fff; border: 0; border-radius: 99px; padding: 9px 22px; font-weight: 600; min-width: 112px; }
+.secundario { background: none; border: 1.5px solid var(--lilas-forte); border-radius: 99px; padding: 7px 16px; }
+.secundario:hover { border-color: var(--tinta); }
+select { background: var(--papel); border: 1.5px solid var(--lilas-forte); border-radius: 8px; padding: 7px 10px; }
+input[type=range] { accent-color: var(--tinta); }
+
+.corrida { display: grid; grid-template-columns: repeat(var(--colunas), minmax(0, 1fr)); gap: 14px; }
+.raia { text-align: left; background: var(--lilas); border: 0; border-radius: 10px; padding: 12px 14px 14px; display: flex; flex-direction: column; min-width: 0; }
+.raia:hover { box-shadow: inset 0 0 0 2px var(--lilas-forte); }
+.raia .nome { font-weight: 600; font-size: 1.06rem; }
+.raia .placar { color: var(--tinta-suave); font-size: .92rem; min-height: 1.5em; font-variant-numeric: tabular-nums; }
+.raia.pronta .placar { color: var(--tinta); font-weight: 600; }
+.raia .palco { height: 132px; margin-top: 10px; }
+.arvores .raia .palco { height: 210px; }
+.relogio { display: flex; flex-direction: column; justify-content: flex-end; padding: 12px 6px; }
+.relogio strong { font-size: 4.6rem; line-height: .9; font-weight: 800; letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
+.relogio span { color: var(--tinta-suave); margin-top: 8px; }
+
+.palco { position: relative; display: flex; align-items: flex-end; gap: 2px; }
+.barra { flex: 1; min-width: 0; border-radius: 2px 2px 0 0; }
+.barra.apagada { background: var(--lilas-forte) !important; }
+.barra.mexeu { box-shadow: 0 0 0 2px var(--tinta); }
+.palco svg { width: 100%; height: 100%; }
+svg text { font: 600 13px var(--texto); text-anchor: middle; dominant-baseline: central; }
+
+.detalhe { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.cena { background: var(--lilas); border-radius: 10px; padding: 20px 20px 12px; position: sticky; top: 12px; }
+.cena .palco { height: 300px; gap: 3px; }
+.marcadores { position: relative; height: 84px; margin-top: 6px; }
+.marcador { position: absolute; transform: translateX(-50%); font: 600 .8rem/1.3 var(--codigo); color: var(--marca); white-space: nowrap; }
+.variaveis { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; min-height: 3.2em; font: 400 .9rem/1.6 var(--codigo); }
+.variaveis b { font-weight: 600; }
+.placar-detalhe { margin: 6px 0; font-variant-numeric: tabular-nums; }
+#linha-do-tempo { width: 100%; }
+pre { margin: 0; overflow-x: auto; font: 400 .84rem/1.65 var(--codigo); font-variant-ligatures: none; }
+.linha { display: block; padding: 0 10px 0 0; border-radius: 4px; width: max-content; min-width: 100%; }
+.linha i { display: inline-block; width: 3.4em; padding-right: 1em; text-align: right; font-style: normal; color: var(--tinta-suave); user-select: none; }
+.linha.ativa { background: var(--sol); }
+.linha.ativa i { color: var(--tinta); }
+.funcao + .funcao { margin-top: 18px; }
+
+@media (max-width: 900px) {
+  .corrida { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .detalhe { grid-template-columns: minmax(0, 1fr); }
+  .cena { position: static; }
+  .cena .palco { height: 200px; }
+}
+@media (max-width: 520px) {
+  .pagina { padding: 16px; }
+  .raia .palco { height: 90px; }
+  .arvores.corrida { grid-template-columns: minmax(0, 1fr); }
+  .relogio strong { font-size: 3.2rem; }
+  nav .fonte { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+<div class="pagina">
+  <nav aria-label="Seções">
+    <a href="#ordenacao">Ordenação</a>
+    <a href="#busca">Busca</a>
+    <a href="#arvore">Árvore binária</a>
+    <a class="fonte" href="https://github.com/thallesdevv/algoritmos-em-python">Código no GitHub</a>
+  </nav>
+  <main>
+    <h1 id="titulo"></h1>
+    <p class="resumo" id="resumo"></p>
+    <div class="controles">
+      <button class="principal" id="tocar"></button>
+      <button class="secundario" id="passo">Próxima linha</button>
+      <button class="secundario" id="reiniciar">Recomeçar</button>
+      <label id="rotulo-caso"><span id="nome-caso"></span> <select id="caso"></select></label>
+      <label>Velocidade <input type="range" id="velocidade" min="0" max="100"></label>
+      <button class="secundario" id="voltar">Ver todos juntos</button>
+    </div>
+    <div class="corrida" id="corrida"></div>
+    <div class="detalhe" id="detalhe" hidden>
+      <div class="cena">
+        <div class="palco" id="palco"></div>
+        <div class="marcadores" id="marcadores"></div>
+        <p class="variaveis" id="variaveis"></p>
+        <p class="placar-detalhe" id="placar"></p>
+        <input type="range" id="linha-do-tempo" min="0" aria-label="Posição na execução">
+      </div>
+      <pre id="codigo" tabindex="0" aria-label="Código-fonte"></pre>
+    </div>
+  </main>
+</div>
+<script src="dados.js"></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const GRUPOS = {
+  ordenacao: {
+    titulo: "Sete ordenações, a mesma lista",
+    resumo: "Todas avançam uma comparação por vez, executando o código Python do repositório. Clique em uma para acompanhar linha por linha.",
+    unidade: ["comparação", "comparações"], caso: "Lista", colunas: 4,
+  },
+  busca: {
+    titulo: "Cinco buscas atrás do mesmo número",
+    resumo: "A lista já está ordenada e tem 32 itens. Só ganham cor as posições que cada busca precisou ler.",
+    unidade: ["leitura", "leituras"], caso: "Número procurado", colunas: 3,
+  },
+  arvore: {
+    titulo: "Doze números, três árvores",
+    resumo: "A ordem de inserção decide o formato. Em ordem crescente, a árvore binária vira uma lista ligada.",
+    unidade: ["comparação", "comparações"], caso: "", colunas: 3,
+  },
+};
+const semMovimento = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let grupo, algoritmo, caso, tocando = false, posicao = 0, acumulado = 0, anterior = 0;
+let raias = [], cena = null, fim = 0;
+
+// Índigo, magenta e amarelo: lista ordenada vira um degradê contínuo.
+function cor(t) {
+  const pontos = [[52, 28, 128], [190, 38, 118], [255, 201, 61]];
+  const p = Math.min(Math.max(t, 0), .9999) * 2, k = Math.floor(p), f = p - k;
+  return `rgb(${pontos[k].map((c, i) => Math.round(c + (pontos[k + 1][i] - c) * f))})`;
+}
+const plural = (n, [um, varios]) => `${n} ${n === 1 ? um : varios}`;
+
+// Uma cena desenha uma gravação em um palco, em qualquer passo.
+function criarCena(palco, tipo, gravacao) {
+  palco.replaceChildren();
+  const { entrada, passos } = gravacao;
+  let atual = -1, itens = [], mudou = [], lidas = new Set(), nos = new Map();
+  const maximo = Math.max(...entrada);
+  const barras = tipo === "arvore" ? [] : entrada.map(() => {
+    const barra = document.createElement("div");
+    barra.className = "barra";
+    palco.append(barra);
+    return barra;
+  });
+
+  function zerar() { atual = -1; itens = [...entrada]; mudou = []; lidas = new Set(); nos = new Map(); }
+  function aplicar(passo) {
+    const m = passo[2];
+    if (tipo === "ordenacao") {
+      if (m.length) mudou = m.map(([i]) => i);
+      for (const [i, v] of m) itens[i] = v;
+    } else if (tipo === "busca") {
+      if (m.length) mudou = m;
+      m.forEach(i => lidas.add(i));
+    } else {
+      for (const [v, pai] of m) nos.set(v, { pai, nivel: pai === null ? 0 : nos.get(pai).nivel + 1 });
+    }
+  }
+  function ir(n) {
+    if (n < atual || atual < 0) zerar();
+    while (atual < n) aplicar(passos[++atual]);
+    desenhar();
+  }
+  function desenhar() {
+    if (tipo === "arvore") return desenharArvore();
+    const acabou = atual === passos.length - 1;
+    barras.forEach((barra, i) => {
+      barra.style.height = `${8 + 92 * itens[i] / maximo}%`;
+      barra.style.background = cor((itens[i] - 1) / (maximo - 1));
+      barra.classList.toggle("apagada", tipo === "busca" && !lidas.has(i));
+      barra.classList.toggle("mexeu", tipo === "busca"
+        ? (acabou ? i === gravacao.resultado : mudou.includes(i))
+        : !acabou && mudou.includes(i));
+    });
+  }
+  function desenharArvore() {
+    const total = entrada.length, niveis = Math.max(6, gravacao.resultado);
+    const L = 480, A = 300, passoY = (A - 32) / (niveis - 1), raio = Math.min(15, passoY * .62);
+    const x = v => 20 + (v - 1) * (L - 40) / (maximo - 1), y = v => 16 + nos.get(v).nivel * passoY;
+    const ativo = passos[atual][1][2] ?? null;
+    let s = `<svg viewBox="0 0 ${L} ${A}" role="img" aria-label="Árvore com ${nos.size} de ${total} nós">`;
+    for (const [v, no] of nos) if (no.pai !== null)
+      s += `<line x1="${x(v)}" y1="${y(v)}" x2="${x(no.pai)}" y2="${y(no.pai)}" stroke="#5d5488" stroke-width="2"/>`;
+    for (const v of nos.keys()) {
+      const t = (v - 1) / (maximo - 1);
+      s += `<circle cx="${x(v)}" cy="${y(v)}" r="${raio}" fill="${cor(t)}" ${v === ativo ? 'stroke="#21164f" stroke-width="4"' : ""}/>`
+        + `<text x="${x(v)}" y="${y(v)}" fill="${t > .68 ? "#21164f" : "#fff"}">${v}</text>`;
+    }
+    palco.innerHTML = s + "</svg>";
+  }
+  // Último passo com no máximo n unidades de trabalho feitas.
+  function irAteContagem(n) {
+    let alvo = Math.max(atual, 0);
+    if (passos[alvo][3] > n) alvo = 0;
+    while (alvo + 1 < passos.length && passos[alvo + 1][3] <= n) alvo++;
+    ir(alvo);
+  }
+  zerar();
+  return { ir, irAteContagem, passos, gravacao, total: passos.at(-1)[3] };
+}
+
+const variaveisDa = linha => algoritmo.codigo.find(f => linha >= f.inicio && linha <= f.fim).variaveis;
+
+function montarCorrida() {
+  const area = $("corrida");
+  area.replaceChildren();
+  area.style.setProperty("--colunas", GRUPOS[grupo].colunas);
+  area.classList.toggle("arvores", grupo === "arvore");
+  raias = DADOS[grupo].map(a => {
+    const raia = document.createElement("button");
+    raia.className = "raia";
+    raia.innerHTML = `<span class="nome">${a.titulo}</span><span class="placar"></span><span class="palco"></span>`;
+    raia.onclick = () => { location.hash = `${grupo}/${a.id}`; };
+    area.append(raia);
+    const c = criarCena(raia.querySelector(".palco"), grupo, a.casos[caso]);
+    return { raia, cena: c, placar: raia.querySelector(".placar") };
+  });
+  const relogio = document.createElement("div");
+  relogio.className = "relogio";
+  relogio.innerHTML = "<strong></strong><span></span>";
+  area.append(relogio);
+  fim = Math.max(...raias.map(r => r.cena.total));
+}
+
+function montarDetalhe() {
+  cena = criarCena($("palco"), grupo, algoritmo.casos[caso]);
+  fim = cena.passos.length - 1;
+  $("linha-do-tempo").max = fim;
+  $("codigo").replaceChildren(...algoritmo.codigo.map(f => {
+    const bloco = document.createElement("div");
+    bloco.className = "funcao";
+    for (const [n, texto] of f.linhas) {
+      const linha = document.createElement("span");
+      linha.className = "linha";
+      linha.dataset.n = n;
+      const numero = document.createElement("i");
+      numero.textContent = n;
+      linha.append(numero, texto || " ");
+      bloco.append(linha);
+    }
+    return bloco;
+  }));
+}
+
+function resultadoDa(c) {
+  const r = c.gravacao.resultado;
+  if (grupo === "busca") return r < 0 ? "não existe, " : "achou com ";
+  if (grupo === "arvore") return `${r} níveis, `;
+  return "ordenou com ";
+}
+
+function mostrar() {
+  if (algoritmo) mostrarDetalhe(); else {
+    for (const { raia, cena: c, placar } of raias) {
+      c.irAteContagem(posicao);
+      const pronta = posicao >= c.total;
+      raia.classList.toggle("pronta", pronta);
+      placar.textContent = pronta ? resultadoDa(c) + plural(c.total, GRUPOS[grupo].unidade) : "";
+    }
+    const relogio = $("corrida").querySelector(".relogio");
+    relogio.children[0].textContent = posicao;
+    relogio.children[1].textContent = `${GRUPOS[grupo].unidade[posicao === 1 ? 0 : 1]} até agora`;
+  }
+  $("tocar").textContent = tocando ? "Pausar" : posicao >= fim ? "Repetir" : "Iniciar";
+}
+
+function mostrarDetalhe() {
+  cena.ir(posicao);
+  const [linha, valores, , contagem] = cena.passos[posicao];
+  const n = cena.gravacao.entrada.length, nomes = variaveisDa(linha);
+  const marcadores = [], textos = [];
+  nomes.forEach((nome, k) => {
+    let valor = valores[k], lugar = valor;
+    if (Array.isArray(valor)) [valor, lugar] = valor;
+    const limpo = nome.replace("@", "");
+    const logico = ["houve_troca", "a_esquerda"].includes(limpo);
+    const texto = valor === null ? (["pai", "atual"].includes(limpo) ? "None" : "…")
+      : logico ? (valor ? "True" : "False") : valor;
+    textos.push(`<span>${limpo} = <b>${texto}</b></span>`);
+    if (nome[0] !== "@" || lugar === null || lugar < 0 || lugar >= n) return;
+    marcadores.push(`<span class="marcador" style="left:${(lugar + .5) / n * 100}%">${limpo}</span>`);
+  });
+  // Nomes longos em posições vizinhas descem para não se sobrepor.
+  $("marcadores").innerHTML = marcadores.join("");
+  $("marcadores").hidden = grupo === "arvore";
+  const postos = [];
+  for (const m of $("marcadores").children) {
+    let topo = 0, r = m.getBoundingClientRect();
+    const colide = () => postos.some(p => p.topo === topo && r.left < p.dir + 4 && r.right > p.esq - 4);
+    while (colide()) topo++;
+    m.style.top = `${topo * 1.15}rem`;
+    postos.push({ topo, esq: r.left, dir: r.right });
+  }
+  const alvo = grupo === "busca" ? `<span>alvo = <b>${cena.gravacao.alvo}</b></span>` : "";
+  $("variaveis").innerHTML = alvo + textos.join("");
+  $("placar").textContent = posicao === fim
+    ? "Fim: " + resultadoDa(cena) + plural(contagem, GRUPOS[grupo].unidade)
+    : plural(contagem, GRUPOS[grupo].unidade);
+  $("linha-do-tempo").value = posicao;
+  for (const l of document.querySelectorAll(".linha")) l.classList.toggle("ativa", +l.dataset.n === linha);
+}
+
+const porSegundo = () => {
+  const v = +$("velocidade").value / 100;
+  return algoritmo ? 1.5 * 80 ** v : 2 * 40 ** v;
+};
+function quadro(agora) {
+  if (!tocando) return;
+  acumulado += Math.min(agora - anterior, 200) / 1000 * porSegundo();
+  anterior = agora;
+  const andar = Math.floor(acumulado);
+  if (andar) {
+    acumulado -= andar;
+    posicao = Math.min(posicao + andar, fim);
+    if (posicao === fim) tocando = false;
+    mostrar();
+  }
+  requestAnimationFrame(quadro);
+}
+function tocar() {
+  if (posicao >= fim) posicao = 0;
+  tocando = true; acumulado = 0; anterior = performance.now();
+  mostrar();
+  requestAnimationFrame(quadro);
+}
+function recomecar() { tocando = false; posicao = 0; mostrar(); }
+
+function montar(automatico) {
+  tocando = false; posicao = 0;
+  if (algoritmo) montarDetalhe(); else montarCorrida();
+  mostrar();
+  if (automatico && !semMovimento) tocar();
+}
+
+function navegar() {
+  const [g, id] = location.hash.slice(1).split("/");
+  const novo = GRUPOS[g] ? g : "ordenacao";
+  if (novo !== grupo) {
+    grupo = novo;
+    const casos = Object.keys(DADOS[grupo][0].casos);
+    $("caso").replaceChildren(...casos.map(c => new Option(c, c)));
+    caso = casos[0];
+    $("nome-caso").textContent = GRUPOS[grupo].caso;
+    $("rotulo-caso").hidden = casos.length < 2;
+  }
+  algoritmo = DADOS[grupo].find(a => a.id === id) ?? null;
+  $("titulo").textContent = algoritmo ? algoritmo.titulo : GRUPOS[grupo].titulo;
+  if (algoritmo) {
+    $("resumo").innerHTML = `A linha amarela é a próxima a executar em <a href="https://github.com/thallesdevv/algoritmos-em-python/blob/main/${algoritmo.arquivo}">${algoritmo.arquivo}</a>.`;
+  } else $("resumo").textContent = GRUPOS[grupo].resumo;
+  $("corrida").hidden = !!algoritmo;
+  $("detalhe").hidden = $("voltar").hidden = $("passo").hidden = !algoritmo;
+  $("velocidade").value = algoritmo ? 45 : { ordenacao: 62, busca: 15, arvore: 45 }[grupo];
+  for (const a of document.querySelectorAll("nav a:not(.fonte)")) {
+    if (a.hash === `#${grupo}`) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  }
+  scrollTo(0, 0);
+  montar(true);
+}
+
+$("tocar").onclick = () => { if (tocando) { tocando = false; mostrar(); } else tocar(); };
+$("passo").onclick = () => { tocando = false; posicao = Math.min(posicao + 1, fim); mostrar(); };
+$("reiniciar").onclick = recomecar;
+$("voltar").onclick = () => { location.hash = grupo; };
+$("caso").onchange = e => { caso = e.target.value; montar(true); };
+$("linha-do-tempo").oninput = e => { tocando = false; posicao = +e.target.value; mostrar(); };
+addEventListener("hashchange", navegar);
+navegar();
+</script>
+</body>
+</html>
