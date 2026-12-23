@@ -3,29 +3,6 @@
 Coleção de algoritmos clássicos em Python puro, sem dependências, cada um com
 explicação, complexidade e testes.
 
-## Visualizador
-
-**[Abrir o visualizador](https://thallesdevv.github.io/algoritmos-em-python/visualizador/)**
-
-Mostra sete ordenações, cinco buscas e a árvore binária de busca em ação. Dá
-para comparar todos juntos ou seguir um deles passo a passo, com o código e a
-explicação de cada linha.
-
-As animações não são uma reimplementação: os algoritmos deste repositório são
-executados de verdade, e cada linha é gravada com `sys.settrace`.
-
-| Arquivo | Para que serve |
-|---|---|
-| [gerar_dados.py](visualizador/gerar_dados.py) | Executa os algoritmos e grava `dados.js` |
-| [explicacoes.py](visualizador/explicacoes.py) | Textos que explicam cada linha |
-| [index.html](visualizador/index.html), [estilo.css](visualizador/estilo.css), [app.js](visualizador/app.js) | A página |
-
-Depois de mudar um algoritmo ou um texto, gere os dados de novo:
-
-```bash
-python -m visualizador.gerar_dados
-```
-
 ## Algoritmos
 
 | Algoritmo | Arquivo | Categoria |
