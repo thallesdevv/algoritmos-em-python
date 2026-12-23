@@ -14,11 +14,14 @@ import ast
 import importlib
 import json
 import random
+import re
 import sys
 from collections.abc import Callable
 from pathlib import Path
 from types import FrameType, ModuleType
 from typing import Any
+
+from visualizador.explicacoes import LICOES, PASSOS, SOBRE
 
 DESTINO = Path(__file__).with_name("dados.js")
 
@@ -160,14 +163,54 @@ def _valores(quadro: FrameType, nomes: list[str]) -> list[Any]:
     return valores
 
 
+class Narrador:
+    """Escolhe a frase de cada passo, já com os valores do momento."""
+
+    def __init__(self, modulo: ModuleType, funcoes: dict[str, list[str]]) -> None:
+        self.textos: list[str] = []
+        self._indices: dict[str, int] = {}
+        self._frases: dict[int, Any] = {}
+        nome = modulo.__name__.rsplit(".", 1)[-1]
+        vistas: dict[str, int] = {}
+        for trecho in _codigo(modulo, funcoes):
+            for numero, linha in trecho["linhas"]:
+                chave = linha.strip()
+                frase = PASSOS[nome].get(chave)
+                if frase is None:
+                    continue
+                if isinstance(frase, list):
+                    vez = vistas.get(chave, 0)
+                    vistas[chave] = vez + 1
+                    frase = frase[vez]
+                self._frases[numero] = compile(f'f"""{frase}"""', chave, "eval")
+
+    def narrar(self, quadro: FrameType) -> int:
+        """Devolve a posição da frase em ``textos``."""
+        if quadro.f_lineno not in self._frases:
+            raise LookupError(
+                f"falta explicar a linha {quadro.f_lineno} de "
+                f"{quadro.f_code.co_filename} em explicacoes.py"
+            )
+        # Montar a frase não pode contar como trabalho do algoritmo.
+        comparacoes = Numero.comparacoes
+        texto = eval(self._frases[quadro.f_lineno], dict(quadro.f_locals))
+        Numero.comparacoes = comparacoes
+        if texto not in self._indices:
+            self._indices[texto] = len(self.textos)
+            self.textos.append(texto)
+        return self._indices[texto]
+
+
 def gravar_ordenacao(nome: str, itens: list[int]) -> dict[str, Any]:
     """Executa a ordenação ``nome`` e devolve os passos gravados.
 
-    Cada passo é ``[linha, valores, mudancas, comparacoes]``, em que
-    ``mudancas`` lista os pares ``[posicao, novo_valor]``.
+    Cada passo é ``[linha, valores, mudancas, comparacoes, texto]``, em que
+    ``mudancas`` lista os pares ``[posicao, novo_valor]`` e ``texto`` é a
+    posição da explicação em ``textos``.
     """
     modulo = importlib.import_module(f"algoritmos.{nome}")
     funcoes = ORDENACAO[nome][1]
+    narrador = Narrador(modulo, funcoes)
     exibida = list(itens)
     passos: list[list[Any]] = []
     lista: list[int] | None = None
@@ -227,7 +270,10 @@ def gravar_ordenacao(nome: str, itens: list[int]) -> dict[str, Any]:
             if int(velho) != int(novo)
         ]
         exibida[:] = [int(v) for v in atual]
-        passos.append([quadro.f_lineno, valores, mudancas, Numero.comparacoes])
+        total = Numero.comparacoes
+        passos.append(
+            [quadro.f_lineno, valores, mudancas, total, narrador.narrar(quadro)]
+        )
 
     Numero.comparacoes = 0
     entrada = [Numero(v) for v in itens]
@@ -238,6 +284,7 @@ def gravar_ordenacao(nome: str, itens: list[int]) -> dict[str, Any]:
     return {
         "entrada": itens,
         "passos": passos,
+        "textos": narrador.textos,
         "resultado": [int(v) for v in saida],
     }
 
@@ -246,6 +293,7 @@ def gravar_busca(nome: str, itens: list[int], alvo: int) -> dict[str, Any]:
     """Executa a busca ``nome``; ``mudancas`` traz as posições lidas."""
     modulo = importlib.import_module(f"algoritmos.{nome}")
     funcoes = {nome: BUSCA[nome][1]}
+    narrador = Narrador(modulo, funcoes)
     lista = ListaObservada(itens)
     passos: list[list[Any]] = []
     vistas = 0
@@ -254,13 +302,20 @@ def gravar_busca(nome: str, itens: list[int], alvo: int) -> dict[str, Any]:
         nonlocal vistas
         lidas = lista.leituras[vistas:]
         vistas = len(lista.leituras)
-        passos.append(
-            [quadro.f_lineno, _valores(quadro, funcoes[nome]), lidas, vistas]
-        )
+        texto = narrador.narrar(quadro)
+        del lista.leituras[vistas:]
+        valores = _valores(quadro, funcoes[nome])
+        passos.append([quadro.f_lineno, valores, lidas, vistas, texto])
 
     funcao = getattr(modulo, nome)
     saida = _observar(modulo, funcoes, ao_executar, lambda: funcao(lista, alvo))
-    return {"entrada": itens, "alvo": alvo, "passos": passos, "resultado": saida}
+    return {
+        "entrada": itens,
+        "alvo": alvo,
+        "passos": passos,
+        "textos": narrador.textos,
+        "resultado": saida,
+    }
 
 
 FUNCOES_ARVORE = {"inserir": ["valor", "pai", "atual", "a_esquerda"], "_religar": []}
@@ -269,6 +324,7 @@ FUNCOES_ARVORE = {"inserir": ["valor", "pai", "atual", "a_esquerda"], "_religar"
 def gravar_arvore(itens: list[int]) -> dict[str, Any]:
     """Insere ``itens``; ``mudancas`` traz ``[valor, pai, a_esquerda]``."""
     modulo = importlib.import_module("algoritmos.arvore_binaria_busca")
+    narrador = Narrador(modulo, FUNCOES_ARVORE)
     arvore = modulo.ArvoreBinariaBusca()
     passos: list[list[Any]] = []
     conhecidos: set[int] = set()
@@ -294,7 +350,10 @@ def gravar_arvore(itens: list[int]) -> dict[str, Any]:
             valor = quadro.f_locals.get(nome)
             valor = getattr(valor, "valor", valor)
             valores.append(int(valor) if isinstance(valor, int) else None)
-        passos.append([quadro.f_lineno, valores, novos(), Numero.comparacoes])
+        total = Numero.comparacoes
+        passos.append(
+            [quadro.f_lineno, valores, novos(), total, narrador.narrar(quadro)]
+        )
 
     def executar() -> None:
         for item in itens:
@@ -302,7 +361,12 @@ def gravar_arvore(itens: list[int]) -> dict[str, Any]:
 
     Numero.comparacoes = 0
     _observar(modulo, FUNCOES_ARVORE, ao_executar, executar)
-    return {"entrada": itens, "passos": passos, "resultado": arvore.altura()}
+    return {
+        "entrada": itens,
+        "passos": passos,
+        "textos": narrador.textos,
+        "resultado": arvore.altura(),
+    }
 
 
 def _entradas() -> dict[str, list[int]]:
@@ -319,6 +383,20 @@ def _entradas() -> dict[str, list[int]]:
     }
 
 
+def _licoes(grupo: str, algoritmos: list[dict[str, Any]]) -> dict[str, str]:
+    """Conclusões de cada caso, com os totais medidos na execução."""
+    totais = {
+        caso: {a["id"]: a["casos"][caso]["passos"][-1][3] for a in algoritmos}
+        for caso in LICOES[grupo]
+    }
+    return {
+        caso: re.sub(
+            r"\{t\[(.*?)\]\[(.*?)\]\}", lambda m: str(totais[m[1]][m[2]]), texto
+        )
+        for caso, texto in LICOES[grupo].items()
+    }
+
+
 def gerar() -> dict[str, Any]:
     """Monta todos os dados da página."""
     ordenacao = []
@@ -329,6 +407,7 @@ def gerar() -> dict[str, Any]:
                 "id": nome,
                 "titulo": titulo,
                 "arquivo": f"algoritmos/{nome}.py",
+                "sobre": SOBRE[nome],
                 "codigo": _codigo(modulo, funcoes),
                 "casos": {
                     caso: gravar_ordenacao(nome, itens)
@@ -354,6 +433,7 @@ def gerar() -> dict[str, Any]:
                 "id": nome,
                 "titulo": titulo,
                 "arquivo": f"algoritmos/{nome}.py",
+                "sobre": SOBRE[nome],
                 "codigo": _codigo(modulo, {nome: variaveis}),
                 "casos": {
                     caso: gravar_busca(nome, valores, alvo)
@@ -373,12 +453,17 @@ def gerar() -> dict[str, Any]:
             "id": chave,
             "titulo": titulo,
             "arquivo": "algoritmos/arvore_binaria_busca.py",
+            "sobre": SOBRE["arvore_binaria_busca"],
             "codigo": _codigo(modulo, FUNCOES_ARVORE),
             "casos": {"": gravar_arvore(itens)},
         }
         for chave, (titulo, itens) in ordens.items()
     ]
-    return {"ordenacao": ordenacao, "busca": busca, "arvore": arvore}
+    grupos = {"ordenacao": ordenacao, "busca": busca, "arvore": arvore}
+    return {
+        nome: {"licoes": _licoes(nome, algoritmos), "algoritmos": algoritmos}
+        for nome, algoritmos in grupos.items()
+    }
 
 
 def conteudo() -> str:
