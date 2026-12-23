@@ -58,7 +58,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] lru_cache — Cache LRU
 
 ## Grafos
-- [ ] bfs — Busca em largura
+- [x] bfs — Busca em largura
 - [ ] dfs — Busca em profundidade
 - [ ] dijkstra — Dijkstra
 - [ ] ordenacao_topologica — Ordenação topológica
