@@ -46,6 +46,7 @@ explicação, complexidade e testes.
 | Pilha | [algoritmos/pilha.py](algoritmos/pilha.py) | Estruturas de dados |
 | Fila | [algoritmos/fila.py](algoritmos/fila.py) | Estruturas de dados |
 | Lista ligada | [algoritmos/lista_ligada.py](algoritmos/lista_ligada.py) | Estruturas de dados |
+| Árvore binária de busca | [algoritmos/arvore_binaria_busca.py](algoritmos/arvore_binaria_busca.py) | Estruturas de dados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
