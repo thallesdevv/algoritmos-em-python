@@ -44,6 +44,7 @@ explicação, complexidade e testes.
 | Conversão de/para números romanos | [algoritmos/numeros_romanos.py](algoritmos/numeros_romanos.py) | Strings |
 | Validação de parênteses balanceados | [algoritmos/validacao_parenteses.py](algoritmos/validacao_parenteses.py) | Strings |
 | Pilha | [algoritmos/pilha.py](algoritmos/pilha.py) | Estruturas de dados |
+| Fila | [algoritmos/fila.py](algoritmos/fila.py) | Estruturas de dados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
