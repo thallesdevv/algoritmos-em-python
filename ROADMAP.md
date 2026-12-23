@@ -61,7 +61,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] bfs — Busca em largura
 - [x] dfs — Busca em profundidade
 - [x] dijkstra — Dijkstra
-- [ ] ordenacao_topologica — Ordenação topológica
+- [x] ordenacao_topologica — Ordenação topológica
 - [ ] kruskal — Kruskal
 - [ ] prim — Prim
 - [ ] bellman_ford — Bellman-Ford
