@@ -52,7 +52,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] fila — Fila
 - [x] lista_ligada — Lista ligada
 - [x] arvore_binaria_busca — Árvore binária de busca
-- [ ] heap_minimo — Heap mínimo
+- [x] heap_minimo — Heap mínimo
 - [ ] union_find — Union-Find
 - [ ] trie — Trie
 - [ ] lru_cache — Cache LRU

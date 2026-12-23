@@ -47,6 +47,7 @@ explicação, complexidade e testes.
 | Fila | [algoritmos/fila.py](algoritmos/fila.py) | Estruturas de dados |
 | Lista ligada | [algoritmos/lista_ligada.py](algoritmos/lista_ligada.py) | Estruturas de dados |
 | Árvore binária de busca | [algoritmos/arvore_binaria_busca.py](algoritmos/arvore_binaria_busca.py) | Estruturas de dados |
+| Heap mínimo | [algoritmos/heap_minimo.py](algoritmos/heap_minimo.py) | Estruturas de dados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
