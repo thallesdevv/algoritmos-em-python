@@ -64,7 +64,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] ordenacao_topologica — Ordenação topológica
 - [x] kruskal — Kruskal
 - [x] prim — Prim
-- [ ] bellman_ford — Bellman-Ford
+- [x] bellman_ford — Bellman-Ford
 - [ ] floyd_warshall — Floyd-Warshall
 - [ ] deteccao_de_ciclo — Detecção de ciclo
 
