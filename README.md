@@ -53,6 +53,7 @@ explicação, complexidade e testes.
 | Cache LRU | [algoritmos/lru_cache.py](algoritmos/lru_cache.py) | Estruturas de dados |
 | Busca em largura | [algoritmos/bfs.py](algoritmos/bfs.py) | Grafos |
 | Busca em profundidade | [algoritmos/dfs.py](algoritmos/dfs.py) | Grafos |
+| Dijkstra | [algoritmos/dijkstra.py](algoritmos/dijkstra.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
