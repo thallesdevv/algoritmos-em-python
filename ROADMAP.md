@@ -54,7 +54,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] arvore_binaria_busca — Árvore binária de busca
 - [x] heap_minimo — Heap mínimo
 - [x] union_find — Union-Find
-- [ ] trie — Trie
+- [x] trie — Trie
 - [ ] lru_cache — Cache LRU
 
 ## Grafos
