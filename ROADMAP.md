@@ -80,5 +80,5 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] torre_de_hanoi — Torre de Hanói
 - [x] n_rainhas — N rainhas
 - [x] permutacoes — Permutações
-- [ ] subconjuntos — Subconjuntos
+- [x] subconjuntos — Subconjuntos
 - [ ] validacao_cpf — Validação de CPF
