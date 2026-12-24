@@ -66,6 +66,7 @@ explicação, complexidade e testes.
 | Troco com menos moedas | [algoritmos/troco_minimo.py](algoritmos/troco_minimo.py) | Programação dinâmica |
 | Soma máxima de subarray (Kadane) | [algoritmos/kadane.py](algoritmos/kadane.py) | Programação dinâmica |
 | Corte de haste | [algoritmos/corte_de_haste.py](algoritmos/corte_de_haste.py) | Programação dinâmica |
+| Torre de Hanói | [algoritmos/torre_de_hanoi.py](algoritmos/torre_de_hanoi.py) | Outros |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
