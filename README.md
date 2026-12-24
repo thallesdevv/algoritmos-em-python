@@ -63,6 +63,7 @@ explicação, complexidade e testes.
 | Problema da mochila 0/1 | [algoritmos/mochila_01.py](algoritmos/mochila_01.py) | Programação dinâmica |
 | Maior subsequência comum | [algoritmos/maior_subsequencia_comum.py](algoritmos/maior_subsequencia_comum.py) | Programação dinâmica |
 | Maior subsequência crescente | [algoritmos/maior_subsequencia_crescente.py](algoritmos/maior_subsequencia_crescente.py) | Programação dinâmica |
+| Troco com menos moedas | [algoritmos/troco_minimo.py](algoritmos/troco_minimo.py) | Programação dinâmica |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
