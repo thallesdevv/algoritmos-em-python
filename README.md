@@ -58,6 +58,7 @@ explicação, complexidade e testes.
 | Kruskal | [algoritmos/kruskal.py](algoritmos/kruskal.py) | Grafos |
 | Prim | [algoritmos/prim.py](algoritmos/prim.py) | Grafos |
 | Bellman-Ford | [algoritmos/bellman_ford.py](algoritmos/bellman_ford.py) | Grafos |
+| Floyd-Warshall | [algoritmos/floyd_warshall.py](algoritmos/floyd_warshall.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
