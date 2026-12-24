@@ -69,6 +69,7 @@ explicação, complexidade e testes.
 | Torre de Hanói | [algoritmos/torre_de_hanoi.py](algoritmos/torre_de_hanoi.py) | Outros |
 | N rainhas | [algoritmos/n_rainhas.py](algoritmos/n_rainhas.py) | Outros |
 | Permutações | [algoritmos/permutacoes.py](algoritmos/permutacoes.py) | Outros |
+| Subconjuntos | [algoritmos/subconjuntos.py](algoritmos/subconjuntos.py) | Outros |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
