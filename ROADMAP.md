@@ -65,7 +65,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] kruskal — Kruskal
 - [x] prim — Prim
 - [x] bellman_ford — Bellman-Ford
-- [ ] floyd_warshall — Floyd-Warshall
+- [x] floyd_warshall — Floyd-Warshall
 - [ ] deteccao_de_ciclo — Detecção de ciclo
 
 ## Programação dinâmica
