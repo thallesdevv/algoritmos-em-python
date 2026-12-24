@@ -68,6 +68,7 @@ explicação, complexidade e testes.
 | Corte de haste | [algoritmos/corte_de_haste.py](algoritmos/corte_de_haste.py) | Programação dinâmica |
 | Torre de Hanói | [algoritmos/torre_de_hanoi.py](algoritmos/torre_de_hanoi.py) | Outros |
 | N rainhas | [algoritmos/n_rainhas.py](algoritmos/n_rainhas.py) | Outros |
+| Permutações | [algoritmos/permutacoes.py](algoritmos/permutacoes.py) | Outros |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
