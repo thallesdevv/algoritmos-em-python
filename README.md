@@ -60,6 +60,7 @@ explicação, complexidade e testes.
 | Bellman-Ford | [algoritmos/bellman_ford.py](algoritmos/bellman_ford.py) | Grafos |
 | Floyd-Warshall | [algoritmos/floyd_warshall.py](algoritmos/floyd_warshall.py) | Grafos |
 | Detecção de ciclo | [algoritmos/deteccao_de_ciclo.py](algoritmos/deteccao_de_ciclo.py) | Grafos |
+| Problema da mochila 0/1 | [algoritmos/mochila_01.py](algoritmos/mochila_01.py) | Programação dinâmica |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
