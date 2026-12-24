@@ -74,7 +74,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] maior_subsequencia_crescente — Maior subsequência crescente
 - [x] troco_minimo — Troco com menos moedas
 - [x] kadane — Soma máxima de subarray (Kadane)
-- [ ] corte_de_haste — Corte de haste
+- [x] corte_de_haste — Corte de haste
 
 ## Outros
 - [ ] torre_de_hanoi — Torre de Hanói
