@@ -65,6 +65,7 @@ explicação, complexidade e testes.
 | Maior subsequência crescente | [algoritmos/maior_subsequencia_crescente.py](algoritmos/maior_subsequencia_crescente.py) | Programação dinâmica |
 | Troco com menos moedas | [algoritmos/troco_minimo.py](algoritmos/troco_minimo.py) | Programação dinâmica |
 | Soma máxima de subarray (Kadane) | [algoritmos/kadane.py](algoritmos/kadane.py) | Programação dinâmica |
+| Corte de haste | [algoritmos/corte_de_haste.py](algoritmos/corte_de_haste.py) | Programação dinâmica |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
