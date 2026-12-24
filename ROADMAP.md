@@ -72,7 +72,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] mochila_01 — Problema da mochila 0/1
 - [x] maior_subsequencia_comum — Maior subsequência comum
 - [x] maior_subsequencia_crescente — Maior subsequência crescente
-- [ ] troco_minimo — Troco com menos moedas
+- [x] troco_minimo — Troco com menos moedas
 - [ ] kadane — Soma máxima de subarray (Kadane)
 - [ ] corte_de_haste — Corte de haste
 
