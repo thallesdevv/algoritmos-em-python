@@ -77,7 +77,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] corte_de_haste — Corte de haste
 
 ## Outros
-- [ ] torre_de_hanoi — Torre de Hanói
+- [x] torre_de_hanoi — Torre de Hanói
 - [ ] n_rainhas — N rainhas
 - [ ] permutacoes — Permutações
 - [ ] subconjuntos — Subconjuntos
