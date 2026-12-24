@@ -71,6 +71,7 @@ explicação, complexidade e testes.
 | Permutações | [algoritmos/permutacoes.py](algoritmos/permutacoes.py) | Outros |
 | Subconjuntos | [algoritmos/subconjuntos.py](algoritmos/subconjuntos.py) | Outros |
 | Validação de CPF | [algoritmos/validacao_cpf.py](algoritmos/validacao_cpf.py) | Outros |
+| Área de polígono | [algoritmos/area_de_poligono.py](algoritmos/area_de_poligono.py) | Geometria |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

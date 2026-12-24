@@ -82,3 +82,15 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] permutacoes — Permutações
 - [x] subconjuntos — Subconjuntos
 - [x] validacao_cpf — Validação de CPF
+
+## Geometria
+- [x] area_de_poligono — Área de polígono
+- [ ] ponto_em_poligono — Ponto em polígono
+- [ ] intersecao_de_segmentos — Interseção de segmentos
+- [ ] envoltoria_convexa — Envoltória convexa
+- [ ] par_de_pontos_mais_proximo — Par de pontos mais próximo
+- [ ] centroide_de_poligono — Centroide de polígono
+- [ ] recorte_de_poligono — Recorte de polígono (Sutherland-Hodgman)
+- [ ] simplificacao_de_linha — Simplificação de linha (Douglas-Peucker)
+- [ ] linha_de_bresenham — Linha de Bresenham
+- [ ] menor_circulo_envolvente — Menor círculo envolvente
