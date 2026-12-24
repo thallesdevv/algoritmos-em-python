@@ -81,4 +81,4 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] n_rainhas — N rainhas
 - [x] permutacoes — Permutações
 - [x] subconjuntos — Subconjuntos
-- [ ] validacao_cpf — Validação de CPF
+- [x] validacao_cpf — Validação de CPF

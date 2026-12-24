@@ -70,6 +70,7 @@ explicação, complexidade e testes.
 | N rainhas | [algoritmos/n_rainhas.py](algoritmos/n_rainhas.py) | Outros |
 | Permutações | [algoritmos/permutacoes.py](algoritmos/permutacoes.py) | Outros |
 | Subconjuntos | [algoritmos/subconjuntos.py](algoritmos/subconjuntos.py) | Outros |
+| Validação de CPF | [algoritmos/validacao_cpf.py](algoritmos/validacao_cpf.py) | Outros |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
