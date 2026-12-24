@@ -73,6 +73,7 @@ explicação, complexidade e testes.
 | Validação de CPF | [algoritmos/validacao_cpf.py](algoritmos/validacao_cpf.py) | Outros |
 | Área de polígono | [algoritmos/area_de_poligono.py](algoritmos/area_de_poligono.py) | Geometria |
 | Ponto em polígono | [algoritmos/ponto_em_poligono.py](algoritmos/ponto_em_poligono.py) | Geometria |
+| Interseção de segmentos | [algoritmos/intersecao_de_segmentos.py](algoritmos/intersecao_de_segmentos.py) | Geometria |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
