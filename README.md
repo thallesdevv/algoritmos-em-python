@@ -59,6 +59,7 @@ explicação, complexidade e testes.
 | Prim | [algoritmos/prim.py](algoritmos/prim.py) | Grafos |
 | Bellman-Ford | [algoritmos/bellman_ford.py](algoritmos/bellman_ford.py) | Grafos |
 | Floyd-Warshall | [algoritmos/floyd_warshall.py](algoritmos/floyd_warshall.py) | Grafos |
+| Detecção de ciclo | [algoritmos/deteccao_de_ciclo.py](algoritmos/deteccao_de_ciclo.py) | Grafos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
