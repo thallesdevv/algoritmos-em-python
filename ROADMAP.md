@@ -86,7 +86,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 ## Geometria
 - [x] area_de_poligono — Área de polígono
 - [x] ponto_em_poligono — Ponto em polígono
-- [ ] intersecao_de_segmentos — Interseção de segmentos
+- [x] intersecao_de_segmentos — Interseção de segmentos
 - [ ] envoltoria_convexa — Envoltória convexa
 - [ ] par_de_pontos_mais_proximo — Par de pontos mais próximo
 - [ ] centroide_de_poligono — Centroide de polígono
