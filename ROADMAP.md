@@ -69,7 +69,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] deteccao_de_ciclo — Detecção de ciclo
 
 ## Programação dinâmica
-- [ ] mochila_01 — Problema da mochila 0/1
+- [x] mochila_01 — Problema da mochila 0/1
 - [ ] maior_subsequencia_comum — Maior subsequência comum
 - [ ] maior_subsequencia_crescente — Maior subsequência crescente
 - [ ] troco_minimo — Troco com menos moedas
