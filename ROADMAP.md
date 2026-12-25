@@ -90,7 +90,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] envoltoria_convexa — Envoltória convexa
 - [x] par_de_pontos_mais_proximo — Par de pontos mais próximo
 - [x] centroide_de_poligono — Centroide de polígono
-- [ ] recorte_de_poligono — Recorte de polígono (Sutherland-Hodgman)
+- [x] recorte_de_poligono — Recorte de polígono (Sutherland-Hodgman)
 - [ ] simplificacao_de_linha — Simplificação de linha (Douglas-Peucker)
 - [ ] linha_de_bresenham — Linha de Bresenham
 - [ ] menor_circulo_envolvente — Menor círculo envolvente
