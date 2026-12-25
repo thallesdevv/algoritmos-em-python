@@ -100,7 +100,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] cifra_de_transposicao — Cifra de transposição colunar
 - [x] cifra_de_playfair — Cifra de Playfair
 - [x] cifra_de_hill — Cifra de Hill
-- [ ] codigo_de_huffman — Código de Huffman
+- [x] codigo_de_huffman — Código de Huffman
 - [ ] base64_codificacao — Codificação Base64
 - [ ] crc32 — CRC-32
 - [ ] codigo_de_hamming — Código de Hamming
