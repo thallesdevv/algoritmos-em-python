@@ -94,3 +94,15 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] simplificacao_de_linha — Simplificação de linha (Douglas-Peucker)
 - [x] linha_de_bresenham — Linha de Bresenham
 - [x] menor_circulo_envolvente — Menor círculo envolvente
+
+## Criptografia e codificação
+- [x] cifra_de_vigenere — Cifra de Vigenère
+- [ ] cifra_de_transposicao — Cifra de transposição colunar
+- [ ] cifra_de_playfair — Cifra de Playfair
+- [ ] cifra_de_hill — Cifra de Hill
+- [ ] codigo_de_huffman — Código de Huffman
+- [ ] base64_codificacao — Codificação Base64
+- [ ] crc32 — CRC-32
+- [ ] codigo_de_hamming — Código de Hamming
+- [ ] diffie_hellman — Troca de chaves Diffie-Hellman
+- [ ] rsa — RSA didático
