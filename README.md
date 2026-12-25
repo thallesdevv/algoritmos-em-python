@@ -74,6 +74,7 @@ explicação, complexidade e testes.
 | Área de polígono | [algoritmos/area_de_poligono.py](algoritmos/area_de_poligono.py) | Geometria |
 | Ponto em polígono | [algoritmos/ponto_em_poligono.py](algoritmos/ponto_em_poligono.py) | Geometria |
 | Interseção de segmentos | [algoritmos/intersecao_de_segmentos.py](algoritmos/intersecao_de_segmentos.py) | Geometria |
+| Envoltória convexa | [algoritmos/envoltoria_convexa.py](algoritmos/envoltoria_convexa.py) | Geometria |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
