@@ -86,6 +86,7 @@ explicação, complexidade e testes.
 | Cifra de Playfair | [algoritmos/cifra_de_playfair.py](algoritmos/cifra_de_playfair.py) | Criptografia e codificação |
 | Cifra de Hill | [algoritmos/cifra_de_hill.py](algoritmos/cifra_de_hill.py) | Criptografia e codificação |
 | Código de Huffman | [algoritmos/codigo_de_huffman.py](algoritmos/codigo_de_huffman.py) | Criptografia e codificação |
+| Codificação Base64 | [algoritmos/base64_codificacao.py](algoritmos/base64_codificacao.py) | Criptografia e codificação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
