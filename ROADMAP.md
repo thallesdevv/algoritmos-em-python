@@ -97,7 +97,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 
 ## Criptografia e codificação
 - [x] cifra_de_vigenere — Cifra de Vigenère
-- [ ] cifra_de_transposicao — Cifra de transposição colunar
+- [x] cifra_de_transposicao — Cifra de transposição colunar
 - [ ] cifra_de_playfair — Cifra de Playfair
 - [ ] cifra_de_hill — Cifra de Hill
 - [ ] codigo_de_huffman — Código de Huffman

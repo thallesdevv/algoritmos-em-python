@@ -82,6 +82,7 @@ explicação, complexidade e testes.
 | Linha de Bresenham | [algoritmos/linha_de_bresenham.py](algoritmos/linha_de_bresenham.py) | Geometria |
 | Menor círculo envolvente | [algoritmos/menor_circulo_envolvente.py](algoritmos/menor_circulo_envolvente.py) | Geometria |
 | Cifra de Vigenère | [algoritmos/cifra_de_vigenere.py](algoritmos/cifra_de_vigenere.py) | Criptografia e codificação |
+| Cifra de transposição colunar | [algoritmos/cifra_de_transposicao.py](algoritmos/cifra_de_transposicao.py) | Criptografia e codificação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
