@@ -78,6 +78,7 @@ explicação, complexidade e testes.
 | Par de pontos mais próximo | [algoritmos/par_de_pontos_mais_proximo.py](algoritmos/par_de_pontos_mais_proximo.py) | Geometria |
 | Centroide de polígono | [algoritmos/centroide_de_poligono.py](algoritmos/centroide_de_poligono.py) | Geometria |
 | Recorte de polígono (Sutherland-Hodgman) | [algoritmos/recorte_de_poligono.py](algoritmos/recorte_de_poligono.py) | Geometria |
+| Simplificação de linha (Douglas-Peucker) | [algoritmos/simplificacao_de_linha.py](algoritmos/simplificacao_de_linha.py) | Geometria |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
