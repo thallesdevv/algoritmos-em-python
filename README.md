@@ -81,6 +81,7 @@ explicação, complexidade e testes.
 | Simplificação de linha (Douglas-Peucker) | [algoritmos/simplificacao_de_linha.py](algoritmos/simplificacao_de_linha.py) | Geometria |
 | Linha de Bresenham | [algoritmos/linha_de_bresenham.py](algoritmos/linha_de_bresenham.py) | Geometria |
 | Menor círculo envolvente | [algoritmos/menor_circulo_envolvente.py](algoritmos/menor_circulo_envolvente.py) | Geometria |
+| Cifra de Vigenère | [algoritmos/cifra_de_vigenere.py](algoritmos/cifra_de_vigenere.py) | Criptografia e codificação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
