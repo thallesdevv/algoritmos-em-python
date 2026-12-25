@@ -103,6 +103,6 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] codigo_de_huffman — Código de Huffman
 - [x] base64_codificacao — Codificação Base64
 - [x] crc32 — CRC-32
-- [ ] codigo_de_hamming — Código de Hamming
+- [x] codigo_de_hamming — Código de Hamming
 - [ ] diffie_hellman — Troca de chaves Diffie-Hellman
 - [ ] rsa — RSA didático
