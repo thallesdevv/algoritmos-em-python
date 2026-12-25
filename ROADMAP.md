@@ -93,4 +93,4 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] recorte_de_poligono — Recorte de polígono (Sutherland-Hodgman)
 - [x] simplificacao_de_linha — Simplificação de linha (Douglas-Peucker)
 - [x] linha_de_bresenham — Linha de Bresenham
-- [ ] menor_circulo_envolvente — Menor círculo envolvente
+- [x] menor_circulo_envolvente — Menor círculo envolvente

@@ -80,6 +80,7 @@ explicação, complexidade e testes.
 | Recorte de polígono (Sutherland-Hodgman) | [algoritmos/recorte_de_poligono.py](algoritmos/recorte_de_poligono.py) | Geometria |
 | Simplificação de linha (Douglas-Peucker) | [algoritmos/simplificacao_de_linha.py](algoritmos/simplificacao_de_linha.py) | Geometria |
 | Linha de Bresenham | [algoritmos/linha_de_bresenham.py](algoritmos/linha_de_bresenham.py) | Geometria |
+| Menor círculo envolvente | [algoritmos/menor_circulo_envolvente.py](algoritmos/menor_circulo_envolvente.py) | Geometria |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
