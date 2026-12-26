@@ -123,7 +123,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] boyer_moore_horspool — Busca de texto Boyer-Moore-Horspool
 - [x] funcao_z — Função Z
 - [x] aho_corasick — Busca de vários padrões (Aho-Corasick)
-- [ ] manacher — Maior substring palíndroma (Manacher)
+- [x] manacher — Maior substring palíndroma (Manacher)
 - [ ] vetor_de_sufixos — Vetor de sufixos
 - [ ] burrows_wheeler — Transformada de Burrows-Wheeler
 - [ ] jaro_winkler — Similaridade de Jaro-Winkler
