@@ -118,3 +118,15 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] gradiente_descendente — Gradiente descendente
 - [x] dbscan — Agrupamento por densidade (DBSCAN)
 - [x] matriz_de_confusao — Matriz de confusão e métricas
+
+## Processamento de texto
+- [x] boyer_moore_horspool — Busca de texto Boyer-Moore-Horspool
+- [ ] funcao_z — Função Z
+- [ ] aho_corasick — Busca de vários padrões (Aho-Corasick)
+- [ ] manacher — Maior substring palíndroma (Manacher)
+- [ ] vetor_de_sufixos — Vetor de sufixos
+- [ ] burrows_wheeler — Transformada de Burrows-Wheeler
+- [ ] jaro_winkler — Similaridade de Jaro-Winkler
+- [ ] soundex — Codificação fonética Soundex
+- [ ] tf_idf — Relevância de termos (TF-IDF)
+- [ ] justificacao_de_texto — Justificação de texto
