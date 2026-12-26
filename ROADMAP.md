@@ -113,7 +113,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] regressao_linear — Regressão linear simples
 - [x] regressao_logistica — Regressão logística
 - [x] perceptron — Perceptron
-- [ ] naive_bayes — Classificador Naive Bayes
+- [x] naive_bayes — Classificador Naive Bayes
 - [ ] arvore_de_decisao — Árvore de decisão
 - [ ] gradiente_descendente — Gradiente descendente
 - [ ] dbscan — Agrupamento por densidade (DBSCAN)
