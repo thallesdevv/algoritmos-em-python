@@ -94,6 +94,7 @@ explicação, complexidade e testes.
 | K vizinhos mais próximos (KNN) | [algoritmos/k_vizinhos_mais_proximos.py](algoritmos/k_vizinhos_mais_proximos.py) | Aprendizado de máquina |
 | Agrupamento k-means | [algoritmos/k_means.py](algoritmos/k_means.py) | Aprendizado de máquina |
 | Regressão linear simples | [algoritmos/regressao_linear.py](algoritmos/regressao_linear.py) | Aprendizado de máquina |
+| Regressão logística | [algoritmos/regressao_logistica.py](algoritmos/regressao_logistica.py) | Aprendizado de máquina |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
