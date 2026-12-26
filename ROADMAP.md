@@ -112,7 +112,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] k_means — Agrupamento k-means
 - [x] regressao_linear — Regressão linear simples
 - [x] regressao_logistica — Regressão logística
-- [ ] perceptron — Perceptron
+- [x] perceptron — Perceptron
 - [ ] naive_bayes — Classificador Naive Bayes
 - [ ] arvore_de_decisao — Árvore de decisão
 - [ ] gradiente_descendente — Gradiente descendente
