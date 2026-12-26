@@ -99,6 +99,7 @@ explicação, complexidade e testes.
 | Classificador Naive Bayes | [algoritmos/naive_bayes.py](algoritmos/naive_bayes.py) | Aprendizado de máquina |
 | Árvore de decisão | [algoritmos/arvore_de_decisao.py](algoritmos/arvore_de_decisao.py) | Aprendizado de máquina |
 | Gradiente descendente | [algoritmos/gradiente_descendente.py](algoritmos/gradiente_descendente.py) | Aprendizado de máquina |
+| Agrupamento por densidade (DBSCAN) | [algoritmos/dbscan.py](algoritmos/dbscan.py) | Aprendizado de máquina |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

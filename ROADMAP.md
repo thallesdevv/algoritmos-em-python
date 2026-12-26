@@ -116,5 +116,5 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] naive_bayes — Classificador Naive Bayes
 - [x] arvore_de_decisao — Árvore de decisão
 - [x] gradiente_descendente — Gradiente descendente
-- [ ] dbscan — Agrupamento por densidade (DBSCAN)
+- [x] dbscan — Agrupamento por densidade (DBSCAN)
 - [ ] matriz_de_confusao — Matriz de confusão e métricas
