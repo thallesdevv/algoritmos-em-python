@@ -92,6 +92,7 @@ explicação, complexidade e testes.
 | Troca de chaves Diffie-Hellman | [algoritmos/diffie_hellman.py](algoritmos/diffie_hellman.py) | Criptografia e codificação |
 | RSA didático | [algoritmos/rsa.py](algoritmos/rsa.py) | Criptografia e codificação |
 | K vizinhos mais próximos (KNN) | [algoritmos/k_vizinhos_mais_proximos.py](algoritmos/k_vizinhos_mais_proximos.py) | Aprendizado de máquina |
+| Agrupamento k-means | [algoritmos/k_means.py](algoritmos/k_means.py) | Aprendizado de máquina |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
