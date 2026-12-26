@@ -111,7 +111,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] k_vizinhos_mais_proximos — K vizinhos mais próximos (KNN)
 - [x] k_means — Agrupamento k-means
 - [x] regressao_linear — Regressão linear simples
-- [ ] regressao_logistica — Regressão logística
+- [x] regressao_logistica — Regressão logística
 - [ ] perceptron — Perceptron
 - [ ] naive_bayes — Classificador Naive Bayes
 - [ ] arvore_de_decisao — Árvore de decisão
