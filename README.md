@@ -105,6 +105,7 @@ explicação, complexidade e testes.
 | Função Z | [algoritmos/funcao_z.py](algoritmos/funcao_z.py) | Processamento de texto |
 | Busca de vários padrões (Aho-Corasick) | [algoritmos/aho_corasick.py](algoritmos/aho_corasick.py) | Processamento de texto |
 | Maior substring palíndroma (Manacher) | [algoritmos/manacher.py](algoritmos/manacher.py) | Processamento de texto |
+| Vetor de sufixos | [algoritmos/vetor_de_sufixos.py](algoritmos/vetor_de_sufixos.py) | Processamento de texto |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
