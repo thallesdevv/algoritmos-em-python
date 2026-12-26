@@ -103,6 +103,7 @@ explicação, complexidade e testes.
 | Matriz de confusão e métricas | [algoritmos/matriz_de_confusao.py](algoritmos/matriz_de_confusao.py) | Aprendizado de máquina |
 | Busca de texto Boyer-Moore-Horspool | [algoritmos/boyer_moore_horspool.py](algoritmos/boyer_moore_horspool.py) | Processamento de texto |
 | Função Z | [algoritmos/funcao_z.py](algoritmos/funcao_z.py) | Processamento de texto |
+| Busca de vários padrões (Aho-Corasick) | [algoritmos/aho_corasick.py](algoritmos/aho_corasick.py) | Processamento de texto |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
