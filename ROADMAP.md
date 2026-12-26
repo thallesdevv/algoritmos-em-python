@@ -105,4 +105,4 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] crc32 — CRC-32
 - [x] codigo_de_hamming — Código de Hamming
 - [x] diffie_hellman — Troca de chaves Diffie-Hellman
-- [ ] rsa — RSA didático
+- [x] rsa — RSA didático

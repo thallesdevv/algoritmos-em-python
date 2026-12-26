@@ -90,6 +90,7 @@ explicação, complexidade e testes.
 | CRC-32 | [algoritmos/crc32.py](algoritmos/crc32.py) | Criptografia e codificação |
 | Código de Hamming | [algoritmos/codigo_de_hamming.py](algoritmos/codigo_de_hamming.py) | Criptografia e codificação |
 | Troca de chaves Diffie-Hellman | [algoritmos/diffie_hellman.py](algoritmos/diffie_hellman.py) | Criptografia e codificação |
+| RSA didático | [algoritmos/rsa.py](algoritmos/rsa.py) | Criptografia e codificação |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
