@@ -97,6 +97,7 @@ explicação, complexidade e testes.
 | Regressão logística | [algoritmos/regressao_logistica.py](algoritmos/regressao_logistica.py) | Aprendizado de máquina |
 | Perceptron | [algoritmos/perceptron.py](algoritmos/perceptron.py) | Aprendizado de máquina |
 | Classificador Naive Bayes | [algoritmos/naive_bayes.py](algoritmos/naive_bayes.py) | Aprendizado de máquina |
+| Árvore de decisão | [algoritmos/arvore_de_decisao.py](algoritmos/arvore_de_decisao.py) | Aprendizado de máquina |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
