@@ -101,6 +101,7 @@ explicação, complexidade e testes.
 | Gradiente descendente | [algoritmos/gradiente_descendente.py](algoritmos/gradiente_descendente.py) | Aprendizado de máquina |
 | Agrupamento por densidade (DBSCAN) | [algoritmos/dbscan.py](algoritmos/dbscan.py) | Aprendizado de máquina |
 | Matriz de confusão e métricas | [algoritmos/matriz_de_confusao.py](algoritmos/matriz_de_confusao.py) | Aprendizado de máquina |
+| Busca de texto Boyer-Moore-Horspool | [algoritmos/boyer_moore_horspool.py](algoritmos/boyer_moore_horspool.py) | Processamento de texto |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
