@@ -106,3 +106,15 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] codigo_de_hamming — Código de Hamming
 - [x] diffie_hellman — Troca de chaves Diffie-Hellman
 - [x] rsa — RSA didático
+
+## Aprendizado de máquina
+- [x] k_vizinhos_mais_proximos — K vizinhos mais próximos (KNN)
+- [ ] k_means — Agrupamento k-means
+- [ ] regressao_linear — Regressão linear simples
+- [ ] regressao_logistica — Regressão logística
+- [ ] perceptron — Perceptron
+- [ ] naive_bayes — Classificador Naive Bayes
+- [ ] arvore_de_decisao — Árvore de decisão
+- [ ] gradiente_descendente — Gradiente descendente
+- [ ] dbscan — Agrupamento por densidade (DBSCAN)
+- [ ] matriz_de_confusao — Matriz de confusão e métricas
