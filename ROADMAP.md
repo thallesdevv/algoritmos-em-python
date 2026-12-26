@@ -122,7 +122,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 ## Processamento de texto
 - [x] boyer_moore_horspool — Busca de texto Boyer-Moore-Horspool
 - [x] funcao_z — Função Z
-- [ ] aho_corasick — Busca de vários padrões (Aho-Corasick)
+- [x] aho_corasick — Busca de vários padrões (Aho-Corasick)
 - [ ] manacher — Maior substring palíndroma (Manacher)
 - [ ] vetor_de_sufixos — Vetor de sufixos
 - [ ] burrows_wheeler — Transformada de Burrows-Wheeler
