@@ -135,7 +135,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] bissecao — Método da bisseção
 - [x] metodo_da_secante — Método da secante
 - [x] regra_de_simpson — Integração numérica (regra de Simpson)
-- [ ] eliminacao_gaussiana — Eliminação gaussiana
+- [x] eliminacao_gaussiana — Eliminação gaussiana
 - [ ] decomposicao_lu — Decomposição LU
 - [ ] interpolacao_de_lagrange — Interpolação de Lagrange
 - [ ] runge_kutta — Método de Runge-Kutta (RK4)
