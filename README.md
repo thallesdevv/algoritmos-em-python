@@ -119,6 +119,7 @@ explicação, complexidade e testes.
 | Interpolação de Lagrange | [algoritmos/interpolacao_de_lagrange.py](algoritmos/interpolacao_de_lagrange.py) | Métodos numéricos |
 | Método de Runge-Kutta (RK4) | [algoritmos/runge_kutta.py](algoritmos/runge_kutta.py) | Métodos numéricos |
 | Método iterativo de Jacobi | [algoritmos/metodo_de_jacobi.py](algoritmos/metodo_de_jacobi.py) | Métodos numéricos |
+| Maior autovalor (método da potência) | [algoritmos/metodo_da_potencia.py](algoritmos/metodo_da_potencia.py) | Métodos numéricos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
