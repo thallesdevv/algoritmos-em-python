@@ -117,6 +117,7 @@ explicação, complexidade e testes.
 | Eliminação gaussiana | [algoritmos/eliminacao_gaussiana.py](algoritmos/eliminacao_gaussiana.py) | Métodos numéricos |
 | Decomposição LU | [algoritmos/decomposicao_lu.py](algoritmos/decomposicao_lu.py) | Métodos numéricos |
 | Interpolação de Lagrange | [algoritmos/interpolacao_de_lagrange.py](algoritmos/interpolacao_de_lagrange.py) | Métodos numéricos |
+| Método de Runge-Kutta (RK4) | [algoritmos/runge_kutta.py](algoritmos/runge_kutta.py) | Métodos numéricos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
