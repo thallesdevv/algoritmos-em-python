@@ -107,6 +107,7 @@ explicação, complexidade e testes.
 | Maior substring palíndroma (Manacher) | [algoritmos/manacher.py](algoritmos/manacher.py) | Processamento de texto |
 | Vetor de sufixos | [algoritmos/vetor_de_sufixos.py](algoritmos/vetor_de_sufixos.py) | Processamento de texto |
 | Transformada de Burrows-Wheeler | [algoritmos/burrows_wheeler.py](algoritmos/burrows_wheeler.py) | Processamento de texto |
+| Similaridade de Jaro-Winkler | [algoritmos/jaro_winkler.py](algoritmos/jaro_winkler.py) | Processamento de texto |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
