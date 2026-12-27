@@ -125,7 +125,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] aho_corasick — Busca de vários padrões (Aho-Corasick)
 - [x] manacher — Maior substring palíndroma (Manacher)
 - [x] vetor_de_sufixos — Vetor de sufixos
-- [ ] burrows_wheeler — Transformada de Burrows-Wheeler
+- [x] burrows_wheeler — Transformada de Burrows-Wheeler
 - [ ] jaro_winkler — Similaridade de Jaro-Winkler
 - [ ] soundex — Codificação fonética Soundex
 - [ ] tf_idf — Relevância de termos (TF-IDF)
