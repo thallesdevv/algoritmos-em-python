@@ -109,6 +109,7 @@ explicação, complexidade e testes.
 | Transformada de Burrows-Wheeler | [algoritmos/burrows_wheeler.py](algoritmos/burrows_wheeler.py) | Processamento de texto |
 | Similaridade de Jaro-Winkler | [algoritmos/jaro_winkler.py](algoritmos/jaro_winkler.py) | Processamento de texto |
 | Codificação fonética Soundex | [algoritmos/soundex.py](algoritmos/soundex.py) | Processamento de texto |
+| Relevância de termos (TF-IDF) | [algoritmos/tf_idf.py](algoritmos/tf_idf.py) | Processamento de texto |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
