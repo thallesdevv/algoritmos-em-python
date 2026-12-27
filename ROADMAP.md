@@ -139,6 +139,6 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] decomposicao_lu — Decomposição LU
 - [x] interpolacao_de_lagrange — Interpolação de Lagrange
 - [x] runge_kutta — Método de Runge-Kutta (RK4)
-- [ ] metodo_de_jacobi — Método iterativo de Jacobi
+- [x] metodo_de_jacobi — Método iterativo de Jacobi
 - [ ] metodo_da_potencia — Maior autovalor (método da potência)
 - [ ] transformada_rapida_de_fourier — Transformada rápida de Fourier (FFT)
