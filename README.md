@@ -112,6 +112,7 @@ explicação, complexidade e testes.
 | Relevância de termos (TF-IDF) | [algoritmos/tf_idf.py](algoritmos/tf_idf.py) | Processamento de texto |
 | Justificação de texto | [algoritmos/justificacao_de_texto.py](algoritmos/justificacao_de_texto.py) | Processamento de texto |
 | Método da bisseção | [algoritmos/bissecao.py](algoritmos/bissecao.py) | Métodos numéricos |
+| Método da secante | [algoritmos/metodo_da_secante.py](algoritmos/metodo_da_secante.py) | Métodos numéricos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
