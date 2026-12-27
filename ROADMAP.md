@@ -142,3 +142,15 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] metodo_de_jacobi — Método iterativo de Jacobi
 - [x] metodo_da_potencia — Maior autovalor (método da potência)
 - [x] transformada_rapida_de_fourier — Transformada rápida de Fourier (FFT)
+
+## Estruturas de dados avançadas
+- [x] arvore_de_fenwick — Árvore de Fenwick
+- [ ] arvore_de_segmentos — Árvore de segmentos
+- [ ] tabela_esparsa — Tabela esparsa (mínimo em intervalo)
+- [ ] tabela_hash — Tabela hash com encadeamento
+- [ ] fila_circular — Fila circular
+- [ ] arvore_avl — Árvore AVL
+- [ ] treap — Treap
+- [ ] skip_list — Skip list
+- [ ] filtro_de_bloom — Filtro de Bloom
+- [ ] arvore_kd — Árvore k-d
