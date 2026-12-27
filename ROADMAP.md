@@ -129,4 +129,4 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] jaro_winkler — Similaridade de Jaro-Winkler
 - [x] soundex — Codificação fonética Soundex
 - [x] tf_idf — Relevância de termos (TF-IDF)
-- [ ] justificacao_de_texto — Justificação de texto
+- [x] justificacao_de_texto — Justificação de texto
