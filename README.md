@@ -116,6 +116,7 @@ explicação, complexidade e testes.
 | Integração numérica (regra de Simpson) | [algoritmos/regra_de_simpson.py](algoritmos/regra_de_simpson.py) | Métodos numéricos |
 | Eliminação gaussiana | [algoritmos/eliminacao_gaussiana.py](algoritmos/eliminacao_gaussiana.py) | Métodos numéricos |
 | Decomposição LU | [algoritmos/decomposicao_lu.py](algoritmos/decomposicao_lu.py) | Métodos numéricos |
+| Interpolação de Lagrange | [algoritmos/interpolacao_de_lagrange.py](algoritmos/interpolacao_de_lagrange.py) | Métodos numéricos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
