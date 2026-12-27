@@ -111,6 +111,7 @@ explicação, complexidade e testes.
 | Codificação fonética Soundex | [algoritmos/soundex.py](algoritmos/soundex.py) | Processamento de texto |
 | Relevância de termos (TF-IDF) | [algoritmos/tf_idf.py](algoritmos/tf_idf.py) | Processamento de texto |
 | Justificação de texto | [algoritmos/justificacao_de_texto.py](algoritmos/justificacao_de_texto.py) | Processamento de texto |
+| Método da bisseção | [algoritmos/bissecao.py](algoritmos/bissecao.py) | Métodos numéricos |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

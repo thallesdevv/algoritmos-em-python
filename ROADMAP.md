@@ -130,3 +130,15 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] soundex — Codificação fonética Soundex
 - [x] tf_idf — Relevância de termos (TF-IDF)
 - [x] justificacao_de_texto — Justificação de texto
+
+## Métodos numéricos
+- [x] bissecao — Método da bisseção
+- [ ] metodo_da_secante — Método da secante
+- [ ] regra_de_simpson — Integração numérica (regra de Simpson)
+- [ ] eliminacao_gaussiana — Eliminação gaussiana
+- [ ] decomposicao_lu — Decomposição LU
+- [ ] interpolacao_de_lagrange — Interpolação de Lagrange
+- [ ] runge_kutta — Método de Runge-Kutta (RK4)
+- [ ] metodo_de_jacobi — Método iterativo de Jacobi
+- [ ] metodo_da_potencia — Maior autovalor (método da potência)
+- [ ] transformada_rapida_de_fourier — Transformada rápida de Fourier (FFT)
