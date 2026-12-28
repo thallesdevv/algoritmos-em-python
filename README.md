@@ -136,6 +136,7 @@ explicação, complexidade e testes.
 | Busca A* | [algoritmos/a_estrela.py](algoritmos/a_estrela.py) | Grafos avançados |
 | Fluxo máximo (Edmonds-Karp) | [algoritmos/edmonds_karp.py](algoritmos/edmonds_karp.py) | Grafos avançados |
 | Emparelhamento bipartido máximo (Hopcroft-Karp) | [algoritmos/hopcroft_karp.py](algoritmos/hopcroft_karp.py) | Grafos avançados |
+| Verificação de grafo bipartido | [algoritmos/grafo_bipartido.py](algoritmos/grafo_bipartido.py) | Grafos avançados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
