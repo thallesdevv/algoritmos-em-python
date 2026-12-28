@@ -160,7 +160,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] pontes_e_articulacoes — Pontes e pontos de articulação
 - [x] a_estrela — Busca A*
 - [x] edmonds_karp — Fluxo máximo (Edmonds-Karp)
-- [ ] hopcroft_karp — Emparelhamento bipartido máximo (Hopcroft-Karp)
+- [x] hopcroft_karp — Emparelhamento bipartido máximo (Hopcroft-Karp)
 - [ ] grafo_bipartido — Verificação de grafo bipartido
 - [ ] caminho_euleriano — Caminho euleriano (Hierholzer)
 - [ ] ancestral_comum_mais_proximo — Ancestral comum mais próximo (LCA)

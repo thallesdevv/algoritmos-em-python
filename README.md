@@ -135,6 +135,7 @@ explicação, complexidade e testes.
 | Pontes e pontos de articulação | [algoritmos/pontes_e_articulacoes.py](algoritmos/pontes_e_articulacoes.py) | Grafos avançados |
 | Busca A* | [algoritmos/a_estrela.py](algoritmos/a_estrela.py) | Grafos avançados |
 | Fluxo máximo (Edmonds-Karp) | [algoritmos/edmonds_karp.py](algoritmos/edmonds_karp.py) | Grafos avançados |
+| Emparelhamento bipartido máximo (Hopcroft-Karp) | [algoritmos/hopcroft_karp.py](algoritmos/hopcroft_karp.py) | Grafos avançados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
