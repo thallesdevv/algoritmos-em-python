@@ -154,3 +154,15 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] skip_list — Skip list
 - [x] filtro_de_bloom — Filtro de Bloom
 - [x] arvore_kd — Árvore k-d
+
+## Grafos avançados
+- [x] componentes_fortemente_conexos — Componentes fortemente conexos (Tarjan)
+- [ ] pontes_e_articulacoes — Pontes e pontos de articulação
+- [ ] a_estrela — Busca A*
+- [ ] edmonds_karp — Fluxo máximo (Edmonds-Karp)
+- [ ] hopcroft_karp — Emparelhamento bipartido máximo (Hopcroft-Karp)
+- [ ] grafo_bipartido — Verificação de grafo bipartido
+- [ ] caminho_euleriano — Caminho euleriano (Hierholzer)
+- [ ] ancestral_comum_mais_proximo — Ancestral comum mais próximo (LCA)
+- [ ] johnson — Caminhos mínimos entre todos os pares (Johnson)
+- [ ] pagerank — PageRank
