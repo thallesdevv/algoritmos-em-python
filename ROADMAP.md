@@ -146,7 +146,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 ## Estruturas de dados avançadas
 - [x] arvore_de_fenwick — Árvore de Fenwick
 - [x] arvore_de_segmentos — Árvore de segmentos
-- [ ] tabela_esparsa — Tabela esparsa (mínimo em intervalo)
+- [x] tabela_esparsa — Tabela esparsa (mínimo em intervalo)
 - [ ] tabela_hash — Tabela hash com encadeamento
 - [ ] fila_circular — Fila circular
 - [ ] arvore_avl — Árvore AVL

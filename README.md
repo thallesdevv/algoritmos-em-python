@@ -123,6 +123,7 @@ explicação, complexidade e testes.
 | Transformada rápida de Fourier (FFT) | [algoritmos/transformada_rapida_de_fourier.py](algoritmos/transformada_rapida_de_fourier.py) | Métodos numéricos |
 | Árvore de Fenwick | [algoritmos/arvore_de_fenwick.py](algoritmos/arvore_de_fenwick.py) | Estruturas de dados avançadas |
 | Árvore de segmentos | [algoritmos/arvore_de_segmentos.py](algoritmos/arvore_de_segmentos.py) | Estruturas de dados avançadas |
+| Tabela esparsa (mínimo em intervalo) | [algoritmos/tabela_esparsa.py](algoritmos/tabela_esparsa.py) | Estruturas de dados avançadas |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
