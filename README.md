@@ -132,6 +132,7 @@ explicação, complexidade e testes.
 | Filtro de Bloom | [algoritmos/filtro_de_bloom.py](algoritmos/filtro_de_bloom.py) | Estruturas de dados avançadas |
 | Árvore k-d | [algoritmos/arvore_kd.py](algoritmos/arvore_kd.py) | Estruturas de dados avançadas |
 | Componentes fortemente conexos (Tarjan) | [algoritmos/componentes_fortemente_conexos.py](algoritmos/componentes_fortemente_conexos.py) | Grafos avançados |
+| Pontes e pontos de articulação | [algoritmos/pontes_e_articulacoes.py](algoritmos/pontes_e_articulacoes.py) | Grafos avançados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
