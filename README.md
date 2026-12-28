@@ -134,6 +134,7 @@ explicação, complexidade e testes.
 | Componentes fortemente conexos (Tarjan) | [algoritmos/componentes_fortemente_conexos.py](algoritmos/componentes_fortemente_conexos.py) | Grafos avançados |
 | Pontes e pontos de articulação | [algoritmos/pontes_e_articulacoes.py](algoritmos/pontes_e_articulacoes.py) | Grafos avançados |
 | Busca A* | [algoritmos/a_estrela.py](algoritmos/a_estrela.py) | Grafos avançados |
+| Fluxo máximo (Edmonds-Karp) | [algoritmos/edmonds_karp.py](algoritmos/edmonds_karp.py) | Grafos avançados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

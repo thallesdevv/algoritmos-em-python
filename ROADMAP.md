@@ -159,7 +159,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] componentes_fortemente_conexos — Componentes fortemente conexos (Tarjan)
 - [x] pontes_e_articulacoes — Pontes e pontos de articulação
 - [x] a_estrela — Busca A*
-- [ ] edmonds_karp — Fluxo máximo (Edmonds-Karp)
+- [x] edmonds_karp — Fluxo máximo (Edmonds-Karp)
 - [ ] hopcroft_karp — Emparelhamento bipartido máximo (Hopcroft-Karp)
 - [ ] grafo_bipartido — Verificação de grafo bipartido
 - [ ] caminho_euleriano — Caminho euleriano (Hierholzer)
