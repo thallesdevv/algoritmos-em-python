@@ -125,6 +125,7 @@ explicação, complexidade e testes.
 | Árvore de segmentos | [algoritmos/arvore_de_segmentos.py](algoritmos/arvore_de_segmentos.py) | Estruturas de dados avançadas |
 | Tabela esparsa (mínimo em intervalo) | [algoritmos/tabela_esparsa.py](algoritmos/tabela_esparsa.py) | Estruturas de dados avançadas |
 | Tabela hash com encadeamento | [algoritmos/tabela_hash.py](algoritmos/tabela_hash.py) | Estruturas de dados avançadas |
+| Fila circular | [algoritmos/fila_circular.py](algoritmos/fila_circular.py) | Estruturas de dados avançadas |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
