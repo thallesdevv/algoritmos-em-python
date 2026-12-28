@@ -151,6 +151,6 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] fila_circular — Fila circular
 - [x] arvore_avl — Árvore AVL
 - [x] treap — Treap
-- [ ] skip_list — Skip list
+- [x] skip_list — Skip list
 - [ ] filtro_de_bloom — Filtro de Bloom
 - [ ] arvore_kd — Árvore k-d

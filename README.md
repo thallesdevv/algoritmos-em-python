@@ -128,6 +128,7 @@ explicação, complexidade e testes.
 | Fila circular | [algoritmos/fila_circular.py](algoritmos/fila_circular.py) | Estruturas de dados avançadas |
 | Árvore AVL | [algoritmos/arvore_avl.py](algoritmos/arvore_avl.py) | Estruturas de dados avançadas |
 | Treap | [algoritmos/treap.py](algoritmos/treap.py) | Estruturas de dados avançadas |
+| Skip list | [algoritmos/skip_list.py](algoritmos/skip_list.py) | Estruturas de dados avançadas |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
