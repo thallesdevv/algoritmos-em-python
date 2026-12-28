@@ -158,7 +158,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 ## Grafos avançados
 - [x] componentes_fortemente_conexos — Componentes fortemente conexos (Tarjan)
 - [x] pontes_e_articulacoes — Pontes e pontos de articulação
-- [ ] a_estrela — Busca A*
+- [x] a_estrela — Busca A*
 - [ ] edmonds_karp — Fluxo máximo (Edmonds-Karp)
 - [ ] hopcroft_karp — Emparelhamento bipartido máximo (Hopcroft-Karp)
 - [ ] grafo_bipartido — Verificação de grafo bipartido
