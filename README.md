@@ -131,6 +131,7 @@ explicação, complexidade e testes.
 | Skip list | [algoritmos/skip_list.py](algoritmos/skip_list.py) | Estruturas de dados avançadas |
 | Filtro de Bloom | [algoritmos/filtro_de_bloom.py](algoritmos/filtro_de_bloom.py) | Estruturas de dados avançadas |
 | Árvore k-d | [algoritmos/arvore_kd.py](algoritmos/arvore_kd.py) | Estruturas de dados avançadas |
+| Componentes fortemente conexos (Tarjan) | [algoritmos/componentes_fortemente_conexos.py](algoritmos/componentes_fortemente_conexos.py) | Grafos avançados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
