@@ -149,7 +149,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] tabela_esparsa — Tabela esparsa (mínimo em intervalo)
 - [x] tabela_hash — Tabela hash com encadeamento
 - [x] fila_circular — Fila circular
-- [ ] arvore_avl — Árvore AVL
+- [x] arvore_avl — Árvore AVL
 - [ ] treap — Treap
 - [ ] skip_list — Skip list
 - [ ] filtro_de_bloom — Filtro de Bloom
