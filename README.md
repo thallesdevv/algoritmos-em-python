@@ -129,6 +129,7 @@ explicação, complexidade e testes.
 | Árvore AVL | [algoritmos/arvore_avl.py](algoritmos/arvore_avl.py) | Estruturas de dados avançadas |
 | Treap | [algoritmos/treap.py](algoritmos/treap.py) | Estruturas de dados avançadas |
 | Skip list | [algoritmos/skip_list.py](algoritmos/skip_list.py) | Estruturas de dados avançadas |
+| Filtro de Bloom | [algoritmos/filtro_de_bloom.py](algoritmos/filtro_de_bloom.py) | Estruturas de dados avançadas |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
