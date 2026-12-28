@@ -153,4 +153,4 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] treap — Treap
 - [x] skip_list — Skip list
 - [x] filtro_de_bloom — Filtro de Bloom
-- [ ] arvore_kd — Árvore k-d
+- [x] arvore_kd — Árvore k-d
