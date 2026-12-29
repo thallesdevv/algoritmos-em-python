@@ -150,6 +150,7 @@ explicação, complexidade e testes.
 | Função de Möbius | [algoritmos/funcao_de_mobius.py](algoritmos/funcao_de_mobius.py) | Teoria dos números |
 | Frações contínuas | [algoritmos/fracoes_continuas.py](algoritmos/fracoes_continuas.py) | Teoria dos números |
 | Logaritmo discreto (baby-step giant-step) | [algoritmos/logaritmo_discreto.py](algoritmos/logaritmo_discreto.py) | Teoria dos números |
+| Raiz quadrada modular (Tonelli-Shanks) | [algoritmos/tonelli_shanks.py](algoritmos/tonelli_shanks.py) | Teoria dos números |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
