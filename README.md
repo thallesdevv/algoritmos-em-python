@@ -141,6 +141,7 @@ explicação, complexidade e testes.
 | Ancestral comum mais próximo (LCA) | [algoritmos/ancestral_comum_mais_proximo.py](algoritmos/ancestral_comum_mais_proximo.py) | Grafos avançados |
 | Caminhos mínimos entre todos os pares (Johnson) | [algoritmos/johnson.py](algoritmos/johnson.py) | Grafos avançados |
 | PageRank | [algoritmos/pagerank.py](algoritmos/pagerank.py) | Grafos avançados |
+| Teorema chinês do resto | [algoritmos/teorema_chines_do_resto.py](algoritmos/teorema_chines_do_resto.py) | Teoria dos números |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

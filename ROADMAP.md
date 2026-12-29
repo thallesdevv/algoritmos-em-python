@@ -166,3 +166,15 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] ancestral_comum_mais_proximo — Ancestral comum mais próximo (LCA)
 - [x] johnson — Caminhos mínimos entre todos os pares (Johnson)
 - [x] pagerank — PageRank
+
+## Teoria dos números
+- [x] teorema_chines_do_resto — Teorema chinês do resto
+- [ ] totiente_de_euler — Função totiente de Euler
+- [ ] fatoracao_em_primos — Fatoração em números primos
+- [ ] pollard_rho — Fatoração rápida (rho de Pollard)
+- [ ] crivo_segmentado — Crivo segmentado
+- [ ] equacao_diofantina — Equação diofantina linear
+- [ ] funcao_de_mobius — Função de Möbius
+- [ ] fracoes_continuas — Frações contínuas
+- [ ] logaritmo_discreto — Logaritmo discreto (baby-step giant-step)
+- [ ] tonelli_shanks — Raiz quadrada modular (Tonelli-Shanks)
