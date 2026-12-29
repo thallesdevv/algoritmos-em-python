@@ -143,6 +143,7 @@ explicação, complexidade e testes.
 | PageRank | [algoritmos/pagerank.py](algoritmos/pagerank.py) | Grafos avançados |
 | Teorema chinês do resto | [algoritmos/teorema_chines_do_resto.py](algoritmos/teorema_chines_do_resto.py) | Teoria dos números |
 | Função totiente de Euler | [algoritmos/totiente_de_euler.py](algoritmos/totiente_de_euler.py) | Teoria dos números |
+| Fatoração em números primos | [algoritmos/fatoracao_em_primos.py](algoritmos/fatoracao_em_primos.py) | Teoria dos números |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
