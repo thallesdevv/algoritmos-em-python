@@ -172,7 +172,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] totiente_de_euler — Função totiente de Euler
 - [x] fatoracao_em_primos — Fatoração em números primos
 - [x] pollard_rho — Fatoração rápida (rho de Pollard)
-- [ ] crivo_segmentado — Crivo segmentado
+- [x] crivo_segmentado — Crivo segmentado
 - [ ] equacao_diofantina — Equação diofantina linear
 - [ ] funcao_de_mobius — Função de Möbius
 - [ ] fracoes_continuas — Frações contínuas
