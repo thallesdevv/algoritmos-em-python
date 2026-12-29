@@ -165,4 +165,4 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] caminho_euleriano — Caminho euleriano (Hierholzer)
 - [x] ancestral_comum_mais_proximo — Ancestral comum mais próximo (LCA)
 - [x] johnson — Caminhos mínimos entre todos os pares (Johnson)
-- [ ] pagerank — PageRank
+- [x] pagerank — PageRank
