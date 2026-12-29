@@ -147,6 +147,7 @@ explicação, complexidade e testes.
 | Fatoração rápida (rho de Pollard) | [algoritmos/pollard_rho.py](algoritmos/pollard_rho.py) | Teoria dos números |
 | Crivo segmentado | [algoritmos/crivo_segmentado.py](algoritmos/crivo_segmentado.py) | Teoria dos números |
 | Equação diofantina linear | [algoritmos/equacao_diofantina.py](algoritmos/equacao_diofantina.py) | Teoria dos números |
+| Função de Möbius | [algoritmos/funcao_de_mobius.py](algoritmos/funcao_de_mobius.py) | Teoria dos números |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
