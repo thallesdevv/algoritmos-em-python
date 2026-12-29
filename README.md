@@ -151,6 +151,7 @@ explicação, complexidade e testes.
 | Frações contínuas | [algoritmos/fracoes_continuas.py](algoritmos/fracoes_continuas.py) | Teoria dos números |
 | Logaritmo discreto (baby-step giant-step) | [algoritmos/logaritmo_discreto.py](algoritmos/logaritmo_discreto.py) | Teoria dos números |
 | Raiz quadrada modular (Tonelli-Shanks) | [algoritmos/tonelli_shanks.py](algoritmos/tonelli_shanks.py) | Teoria dos números |
+| Resolução de sudoku | [algoritmos/sudoku.py](algoritmos/sudoku.py) | Backtracking e combinatória |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
