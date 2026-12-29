@@ -176,5 +176,5 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] equacao_diofantina — Equação diofantina linear
 - [x] funcao_de_mobius — Função de Möbius
 - [x] fracoes_continuas — Frações contínuas
-- [ ] logaritmo_discreto — Logaritmo discreto (baby-step giant-step)
+- [x] logaritmo_discreto — Logaritmo discreto (baby-step giant-step)
 - [ ] tonelli_shanks — Raiz quadrada modular (Tonelli-Shanks)
