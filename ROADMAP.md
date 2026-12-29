@@ -171,7 +171,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] teorema_chines_do_resto — Teorema chinês do resto
 - [x] totiente_de_euler — Função totiente de Euler
 - [x] fatoracao_em_primos — Fatoração em números primos
-- [ ] pollard_rho — Fatoração rápida (rho de Pollard)
+- [x] pollard_rho — Fatoração rápida (rho de Pollard)
 - [ ] crivo_segmentado — Crivo segmentado
 - [ ] equacao_diofantina — Equação diofantina linear
 - [ ] funcao_de_mobius — Função de Möbius
