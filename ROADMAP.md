@@ -164,5 +164,5 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] grafo_bipartido — Verificação de grafo bipartido
 - [x] caminho_euleriano — Caminho euleriano (Hierholzer)
 - [x] ancestral_comum_mais_proximo — Ancestral comum mais próximo (LCA)
-- [ ] johnson — Caminhos mínimos entre todos os pares (Johnson)
+- [x] johnson — Caminhos mínimos entre todos os pares (Johnson)
 - [ ] pagerank — PageRank
