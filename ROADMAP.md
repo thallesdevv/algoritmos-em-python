@@ -175,6 +175,6 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] crivo_segmentado — Crivo segmentado
 - [x] equacao_diofantina — Equação diofantina linear
 - [x] funcao_de_mobius — Função de Möbius
-- [ ] fracoes_continuas — Frações contínuas
+- [x] fracoes_continuas — Frações contínuas
 - [ ] logaritmo_discreto — Logaritmo discreto (baby-step giant-step)
 - [ ] tonelli_shanks — Raiz quadrada modular (Tonelli-Shanks)
