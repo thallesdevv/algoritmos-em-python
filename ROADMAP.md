@@ -163,6 +163,6 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] hopcroft_karp — Emparelhamento bipartido máximo (Hopcroft-Karp)
 - [x] grafo_bipartido — Verificação de grafo bipartido
 - [x] caminho_euleriano — Caminho euleriano (Hierholzer)
-- [ ] ancestral_comum_mais_proximo — Ancestral comum mais próximo (LCA)
+- [x] ancestral_comum_mais_proximo — Ancestral comum mais próximo (LCA)
 - [ ] johnson — Caminhos mínimos entre todos os pares (Johnson)
 - [ ] pagerank — PageRank

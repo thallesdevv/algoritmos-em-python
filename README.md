@@ -138,6 +138,7 @@ explicação, complexidade e testes.
 | Emparelhamento bipartido máximo (Hopcroft-Karp) | [algoritmos/hopcroft_karp.py](algoritmos/hopcroft_karp.py) | Grafos avançados |
 | Verificação de grafo bipartido | [algoritmos/grafo_bipartido.py](algoritmos/grafo_bipartido.py) | Grafos avançados |
 | Caminho euleriano (Hierholzer) | [algoritmos/caminho_euleriano.py](algoritmos/caminho_euleriano.py) | Grafos avançados |
+| Ancestral comum mais próximo (LCA) | [algoritmos/ancestral_comum_mais_proximo.py](algoritmos/ancestral_comum_mais_proximo.py) | Grafos avançados |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
