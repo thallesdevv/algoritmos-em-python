@@ -173,7 +173,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] fatoracao_em_primos — Fatoração em números primos
 - [x] pollard_rho — Fatoração rápida (rho de Pollard)
 - [x] crivo_segmentado — Crivo segmentado
-- [ ] equacao_diofantina — Equação diofantina linear
+- [x] equacao_diofantina — Equação diofantina linear
 - [ ] funcao_de_mobius — Função de Möbius
 - [ ] fracoes_continuas — Frações contínuas
 - [ ] logaritmo_discreto — Logaritmo discreto (baby-step giant-step)

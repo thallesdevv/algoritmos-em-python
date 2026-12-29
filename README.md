@@ -146,6 +146,7 @@ explicação, complexidade e testes.
 | Fatoração em números primos | [algoritmos/fatoracao_em_primos.py](algoritmos/fatoracao_em_primos.py) | Teoria dos números |
 | Fatoração rápida (rho de Pollard) | [algoritmos/pollard_rho.py](algoritmos/pollard_rho.py) | Teoria dos números |
 | Crivo segmentado | [algoritmos/crivo_segmentado.py](algoritmos/crivo_segmentado.py) | Teoria dos números |
+| Equação diofantina linear | [algoritmos/equacao_diofantina.py](algoritmos/equacao_diofantina.py) | Teoria dos números |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
