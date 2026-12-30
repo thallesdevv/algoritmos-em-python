@@ -187,6 +187,6 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] proxima_permutacao — Próxima permutação lexicográfica
 - [x] codigo_gray — Código de Gray
 - [x] particoes_de_inteiro — Partições de um inteiro
-- [ ] fisher_yates — Embaralhamento de Fisher-Yates
+- [x] fisher_yates — Embaralhamento de Fisher-Yates
 - [ ] caixeiro_viajante — Caixeiro viajante (Held-Karp)
 - [ ] cobertura_exata — Cobertura exata (Algoritmo X)
