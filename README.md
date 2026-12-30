@@ -156,6 +156,7 @@ explicação, complexidade e testes.
 | Coloração de grafo | [algoritmos/coloracao_de_grafo.py](algoritmos/coloracao_de_grafo.py) | Backtracking e combinatória |
 | Soma de subconjuntos | [algoritmos/soma_de_subconjuntos.py](algoritmos/soma_de_subconjuntos.py) | Backtracking e combinatória |
 | Próxima permutação lexicográfica | [algoritmos/proxima_permutacao.py](algoritmos/proxima_permutacao.py) | Backtracking e combinatória |
+| Código de Gray | [algoritmos/codigo_gray.py](algoritmos/codigo_gray.py) | Backtracking e combinatória |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

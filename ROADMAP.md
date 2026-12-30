@@ -185,7 +185,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] coloracao_de_grafo — Coloração de grafo
 - [x] soma_de_subconjuntos — Soma de subconjuntos
 - [x] proxima_permutacao — Próxima permutação lexicográfica
-- [ ] codigo_gray — Código de Gray
+- [x] codigo_gray — Código de Gray
 - [ ] particoes_de_inteiro — Partições de um inteiro
 - [ ] fisher_yates — Embaralhamento de Fisher-Yates
 - [ ] caixeiro_viajante — Caixeiro viajante (Held-Karp)
