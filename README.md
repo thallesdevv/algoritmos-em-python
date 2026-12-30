@@ -158,6 +158,7 @@ explicação, complexidade e testes.
 | Próxima permutação lexicográfica | [algoritmos/proxima_permutacao.py](algoritmos/proxima_permutacao.py) | Backtracking e combinatória |
 | Código de Gray | [algoritmos/codigo_gray.py](algoritmos/codigo_gray.py) | Backtracking e combinatória |
 | Partições de um inteiro | [algoritmos/particoes_de_inteiro.py](algoritmos/particoes_de_inteiro.py) | Backtracking e combinatória |
+| Embaralhamento de Fisher-Yates | [algoritmos/fisher_yates.py](algoritmos/fisher_yates.py) | Backtracking e combinatória |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
