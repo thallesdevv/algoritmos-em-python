@@ -152,6 +152,7 @@ explicação, complexidade e testes.
 | Logaritmo discreto (baby-step giant-step) | [algoritmos/logaritmo_discreto.py](algoritmos/logaritmo_discreto.py) | Teoria dos números |
 | Raiz quadrada modular (Tonelli-Shanks) | [algoritmos/tonelli_shanks.py](algoritmos/tonelli_shanks.py) | Teoria dos números |
 | Resolução de sudoku | [algoritmos/sudoku.py](algoritmos/sudoku.py) | Backtracking e combinatória |
+| Passeio do cavalo (heurística de Warnsdorff) | [algoritmos/passeio_do_cavalo.py](algoritmos/passeio_do_cavalo.py) | Backtracking e combinatória |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 

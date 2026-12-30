@@ -181,7 +181,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 
 ## Backtracking e combinatória
 - [x] sudoku — Resolução de sudoku
-- [ ] passeio_do_cavalo — Passeio do cavalo (heurística de Warnsdorff)
+- [x] passeio_do_cavalo — Passeio do cavalo (heurística de Warnsdorff)
 - [ ] coloracao_de_grafo — Coloração de grafo
 - [ ] soma_de_subconjuntos — Soma de subconjuntos
 - [ ] proxima_permutacao — Próxima permutação lexicográfica
