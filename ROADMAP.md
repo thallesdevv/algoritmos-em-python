@@ -183,7 +183,7 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] sudoku — Resolução de sudoku
 - [x] passeio_do_cavalo — Passeio do cavalo (heurística de Warnsdorff)
 - [x] coloracao_de_grafo — Coloração de grafo
-- [ ] soma_de_subconjuntos — Soma de subconjuntos
+- [x] soma_de_subconjuntos — Soma de subconjuntos
 - [ ] proxima_permutacao — Próxima permutação lexicográfica
 - [ ] codigo_gray — Código de Gray
 - [ ] particoes_de_inteiro — Partições de um inteiro

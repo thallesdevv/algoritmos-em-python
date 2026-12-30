@@ -154,6 +154,7 @@ explicação, complexidade e testes.
 | Resolução de sudoku | [algoritmos/sudoku.py](algoritmos/sudoku.py) | Backtracking e combinatória |
 | Passeio do cavalo (heurística de Warnsdorff) | [algoritmos/passeio_do_cavalo.py](algoritmos/passeio_do_cavalo.py) | Backtracking e combinatória |
 | Coloração de grafo | [algoritmos/coloracao_de_grafo.py](algoritmos/coloracao_de_grafo.py) | Backtracking e combinatória |
+| Soma de subconjuntos | [algoritmos/soma_de_subconjuntos.py](algoritmos/soma_de_subconjuntos.py) | Backtracking e combinatória |
 
 Os próximos estão no [ROADMAP.md](ROADMAP.md).
 
