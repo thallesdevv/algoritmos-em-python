@@ -188,5 +188,5 @@ implementação, docstring e testes. Marque `[x]` quando o PR for mesclado.
 - [x] codigo_gray — Código de Gray
 - [x] particoes_de_inteiro — Partições de um inteiro
 - [x] fisher_yates — Embaralhamento de Fisher-Yates
-- [ ] caixeiro_viajante — Caixeiro viajante (Held-Karp)
+- [x] caixeiro_viajante — Caixeiro viajante (Held-Karp)
 - [ ] cobertura_exata — Cobertura exata (Algoritmo X)
